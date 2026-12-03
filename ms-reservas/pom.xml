@@ -190,6 +190,61 @@
                     </targetTests>
                 </configuration>
             </plugin>
+
+            <!--
+                Las suites heredadas de la E2 (API, UI y Cucumber) son de caja negra contra la
+                aplicación levantada en localhost:8082. Por defecto quedan fuera, para que
+                mvn verify no dependa del ambiente. Se ejecutan con el perfil "sistema".
+            -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <excludes>
+                        <exclude>**/reservas/api/**</exclude>
+                        <exclude>**/reservas/ui/**</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <configuration>
+                    <excludes>
+                        <exclude>**/reservas/gherkin/**</exclude>
+                        <exclude>**/reservas/ui/**</exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
         </plugins>
     </build>
+
+    <profiles>
+        <!--
+            Suites de sistema de la E2 contra el ambiente completo:
+                docker compose up -d
+                mvn -B -Psistema -pl ms-reservas verify
+        -->
+        <profile>
+            <id>sistema</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-surefire-plugin</artifactId>
+                        <configuration>
+                            <excludes combine.self="override"/>
+                        </configuration>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-failsafe-plugin</artifactId>
+                        <configuration>
+                            <excludes combine.self="override"/>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 </project>
