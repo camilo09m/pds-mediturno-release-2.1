@@ -1,0 +1,102 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cadel/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 39 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/src/test/java/cl/losandes/mediturno/reservas/plomeria/BaseDePlomeria.java: /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/src/test/java/cl/losandes/mediturno/reservas/plomeria/BaseDePlomeria.java uses or overrides a deprecated API.
+[INFO] /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/src/test/java/cl/losandes/mediturno/reservas/plomeria/BaseDePlomeria.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-reservas ---
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Dec 03, 2026 11:46:07 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 11:46:07 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 11:46:09 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.integracion.ValidadorPrevisionWireMockIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-03T23:46:14.087-03:00  WARN 17108 --- [ms-reservas] [Pool-1-worker-1] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/home/cadel/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+	jar:file:/home/cadel/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-03T23:46:14.123-03:00  INFO 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ValidadorPrevisionWireMockIT   : Starting ValidadorPrevisionWireMockIT using Java 21.0.11 with PID 17108 (started by cadel in /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas)
+2026-12-03T23:46:14.124-03:00  INFO 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ValidadorPrevisionWireMockIT   : The following 1 profile is active: "local"
+2026-12-03T23:46:16.399-03:00  INFO 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ValidadorPrevisionWireMockIT   : Started ValidadorPrevisionWireMockIT in 3.157 seconds (process running for 9.563)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cadel/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-03T23:46:20.854-03:00  WARN 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:39967/prevision/11.111.111-1": Read timed out. La reserva continúa sin verificación previsional.
+2026-12-03T23:46:21.507-03:00  WARN 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$TooManyRequests: 429 Too Many Requests: "{"error":"CUOTA"}". La reserva continúa sin verificación previsional.
+2026-12-03T23:46:21.529-03:00  WARN 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{"error":"NO_DISPONIBLE"}". La reserva continúa sin verificación previsional.
+2026-12-03T23:46:24.521-03:00  WARN 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.RestClientException: Error while extracting response for type [cl.losandes.mediturno.reservas.infraestructura.clientes.Contratos$ValidacionPrevision] and content type [application/json]. La reserva continúa sin verificación previsional.
+2026-12-03T23:46:24.550-03:00  WARN 17108 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.RestClientException: Error while extracting response for type [cl.losandes.mediturno.reservas.infraestructura.clientes.Contratos$ValidacionPrevision] and content type [application/octet-stream]. La reserva continúa sin verificación previsional.
+[WARNING] Tests run: 12, Failures: 0, Errors: 0, Skipped: 3, Time elapsed: 14.91 s -- in cl.losandes.mediturno.reservas.integracion.ValidadorPrevisionWireMockIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 12, Failures: 0, Errors: 0, Skipped: 3
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-reservas ---
+[INFO] Loading execution data file /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-reservas' with 67 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-reservas ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  28.036 s
+[INFO] Finished at: 2026-12-03T23:46:26-03:00
+[INFO] ------------------------------------------------------------------------
