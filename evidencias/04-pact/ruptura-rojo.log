@@ -1,0 +1,1047 @@
+Verifica los pactos (ms-tarificacion y ms-pacientes)	Verificación de los proveedores	﻿2026-12-06T00:05:44.4122766Z ##[group]Run mvn -B -ntp -pl ms-tarificacion,ms-pacientes -am verify -Dit.test='*ProveedorPactIT' -Dtest=NoExiste -Dsurefire.failIfNoSpecifiedTests=false -Dfailsafe.failIfNoSpecifiedTests=false
+[36;1mmvn -B -ntp -pl ms-tarificacion,ms-pacientes -am verify -Dit.test='*ProveedorPactIT' -Dtest=NoExiste -Dsurefire.failIfNoSpecifiedTests=false -Dfailsafe.failIfNoSpecifiedTests=false[0m
+shell: /usr/bin/bash -e {0}
+env:
+  JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+  JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+##[endgroup]
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] mediturno-release-2.1                                              [pom]
+[INFO] ms-tarificacion                                                    [jar]
+[INFO] ms-pacientes                                                       [jar]
+[INFO] 
+[INFO] ------------< cl.losandes.mediturno:mediturno-release-2.1 >-------------
+[INFO] Building mediturno-release-2.1 2.1.0                               [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ mediturno-release-2.1 ---
+[INFO] argLine set to -javaagent:/home/runner/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/target/jacoco.exec
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ mediturno-release-2.1 ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ mediturno-release-2.1 ---
+[INFO] Skipping JaCoCo execution due to missing execution data file.
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ mediturno-release-2.1 ---
+[INFO] 
+[INFO] ---------------< cl.losandes.mediturno:ms-tarificacion >----------------
+[INFO] Building ms-tarificacion 2.1.0                                     [2/3]
+[INFO]   from ms-tarificacion/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-tarificacion ---
+[INFO] argLine set to -javaagent:/home/runner/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-tarificacion ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-tarificacion ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 14 source files with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-tarificacion ---
+[INFO] skip non existing resourceDirectory /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-tarificacion ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-tarificacion ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-tarificacion ---
+[INFO] Building jar: /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/target/ms-tarificacion-2.1.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-tarificacion ---
+[INFO] Replacing main artifact /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/target/ms-tarificacion-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/target/ms-tarificacion-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-tarificacion ---
+[INFO] Replacing main artifact /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/target/ms-tarificacion-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/target/ms-tarificacion-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-tarificacion ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.losandes.mediturno.tarificacion.contrato.TarificacionProveedorPactIT
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-06T00:06:01.198Z  INFO 2549 --- [ms-tarificacion] [           main] c.l.m.t.c.TarificacionProveedorPactIT    : Starting TarificacionProveedorPactIT using Java 17.0.21.1 with PID 2549 (started by runner in /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion)
+2026-12-06T00:06:01.204Z  INFO 2549 --- [ms-tarificacion] [           main] c.l.m.t.c.TarificacionProveedorPactIT    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T00:06:03.545Z  INFO 2549 --- [ms-tarificacion] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-06T00:06:03.570Z  INFO 2549 --- [ms-tarificacion] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T00:06:03.571Z  INFO 2549 --- [ms-tarificacion] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-12-06T00:06:03.646Z  INFO 2549 --- [ms-tarificacion] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06T00:06:03.648Z  INFO 2549 --- [ms-tarificacion] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1914 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-06T00:06:04.799Z  INFO 2549 --- [ms-tarificacion] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-06T00:06:05.111Z  INFO 2549 --- [ms-tarificacion] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 43743 (http) with context path '/'
+2026-12-06T00:06:05.143Z  INFO 2549 --- [ms-tarificacion] [           main] c.l.m.t.c.TarificacionProveedorPactIT    : Started TarificacionProveedorPactIT in 4.556 seconds (process running for 8.34)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+
+Verifying a pact between ms-reservas and ms-tarificacion
+  [Using File ../contratos/pacts/ms-reservas-ms-tarificacion.json]
+  una solicitud de tarificación para un paciente FONASA B
+2026-12-06T00:06:06.759Z  WARN 2549 --- [ms-tarificacion] [       Thread-4] au.com.dius.pact.core.support.Metrics    : 
+            Please note: we are tracking events anonymously to gather important usage statistics like JVM version
+            and operating system. To disable tracking, set the 'pact_do_not_track' system property or environment
+            variable to 'true'.
+            
+2026-12-06T00:06:06.915Z  INFO 2549 --- [ms-tarificacion] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T00:06:06.915Z  INFO 2549 --- [ms-tarificacion] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T00:06:06.918Z  INFO 2549 --- [ms-tarificacion] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+    returns a response which
+      has status code 200 (OK)
+      has a matching body (OK)
+2026-12-06T00:06:07.250Z  WARN 2549 --- [ms-tarificacion] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Skipping publishing of verification results as it has been disabled (pact.verifier.publishResults is not 'true')
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.064 s -- in cl.losandes.mediturno.tarificacion.contrato.TarificacionProveedorPactIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-tarificacion ---
+[INFO] Loading execution data file /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-tarificacion/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-tarificacion' with 12 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-tarificacion ---
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-pacientes >-----------------
+[INFO] Building ms-pacientes 2.1.0                                        [3/3]
+[INFO]   from ms-pacientes/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-pacientes ---
+[INFO] argLine set to -javaagent:/home/runner/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-pacientes ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-pacientes ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 15 source files with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-pacientes ---
+[INFO] skip non existing resourceDirectory /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-pacientes ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-pacientes ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-pacientes ---
+[INFO] Building jar: /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/ms-pacientes-2.1.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-pacientes ---
+[INFO] Replacing main artifact /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/ms-pacientes-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/ms-pacientes-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-pacientes ---
+[INFO] Replacing main artifact /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/ms-pacientes-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/ms-pacientes-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-pacientes ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+00:06:11.123 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT]: PacientesProveedorPactIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:06:11.229 [main] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+00:06:11.236 [main] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+00:06:11.283 [main] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.4
+00:06:12.169 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+00:06:12.195 [main] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+00:06:12.217 [main] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.4.2
+  API Version: 1.54
+  Operating System: Ubuntu 26.04.1 LTS
+  Total Memory: 15983 MB
+00:06:12.420 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling docker image: testcontainers/ryuk:0.12.0. Please be patient; this may take some time but only needs to be done once.
+00:06:13.234 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Starting to pull image
+00:06:13.271 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling image layers:  0 pending,  0 downloaded,  0 extracted, (0 bytes/0 bytes)
+00:06:13.588 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling image layers:  2 pending,  1 downloaded,  0 extracted, (0 bytes/? MB)
+00:06:13.688 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling image layers:  1 pending,  2 downloaded,  0 extracted, (0 bytes/? MB)
+00:06:13.787 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling image layers:  0 pending,  3 downloaded,  0 extracted, (0 bytes/0 bytes)
+00:06:13.792 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling image layers:  0 pending,  3 downloaded,  1 extracted, (0 bytes/0 bytes)
+00:06:13.857 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling image layers:  0 pending,  3 downloaded,  2 extracted, (0 bytes/0 bytes)
+00:06:13.858 [docker-java-stream--1900126211] INFO tc.testcontainers/ryuk:0.12.0 -- Pulling image layers:  0 pending,  3 downloaded,  3 extracted, (0 bytes/0 bytes)
+00:06:13.859 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Image testcontainers/ryuk:0.12.0 pull took PT1.439234132S
+00:06:13.927 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+00:06:14.326 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: 8b18ec2220b85c3877a4a9ac8566559121fae4fd9e6e433c866f635daf2c5d98
+00:06:14.671 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT0.743516634S
+00:06:14.677 [main] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+00:06:14.677 [main] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+00:06:14.678 [main] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+00:06:14.681 [main] INFO tc.postgres:16-alpine -- Pulling docker image: postgres:16-alpine. Please be patient; this may take some time but only needs to be done once.
+00:06:15.456 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Starting to pull image
+00:06:15.457 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  0 pending,  0 downloaded,  0 extracted, (0 bytes/0 bytes)
+00:06:15.891 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  9 pending,  1 downloaded,  0 extracted, (0 bytes/? MB)
+00:06:15.989 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  8 pending,  2 downloaded,  0 extracted, (9 MB/? MB)
+00:06:15.992 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  7 pending,  3 downloaded,  0 extracted, (9 MB/? MB)
+00:06:15.994 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  6 pending,  4 downloaded,  0 extracted, (9 MB/? MB)
+00:06:15.996 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  5 pending,  5 downloaded,  0 extracted, (9 MB/? MB)
+00:06:15.997 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  4 pending,  6 downloaded,  0 extracted, (9 MB/? MB)
+00:06:16.000 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  3 pending,  7 downloaded,  0 extracted, (9 MB/? MB)
+00:06:16.000 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  2 pending,  8 downloaded,  0 extracted, (9 MB/? MB)
+00:06:16.001 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending,  9 downloaded,  0 extracted, (9 MB/? MB)
+00:06:16.189 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending, 10 downloaded,  0 extracted, (36 MB/? MB)
+00:06:16.192 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending, 10 downloaded,  1 extracted, (67 MB/? MB)
+00:06:16.204 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending, 10 downloaded,  2 extracted, (67 MB/? MB)
+00:06:16.291 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending, 11 downloaded,  2 extracted, (97 MB/? MB)
+00:06:16.291 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending, 11 downloaded,  3 extracted, (97 MB/? MB)
+00:06:16.298 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending, 11 downloaded,  4 extracted, (97 MB/? MB)
+00:06:16.301 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  1 pending, 11 downloaded,  5 extracted, (97 MB/? MB)
+00:06:16.390 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  0 pending, 12 downloaded,  5 extracted, (97 MB/106 MB)
+00:06:17.973 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  0 pending, 12 downloaded,  6 extracted, (97 MB/106 MB)
+00:06:17.974 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  0 pending, 12 downloaded,  7 extracted, (97 MB/106 MB)
+00:06:17.976 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  0 pending, 12 downloaded,  8 extracted, (97 MB/106 MB)
+00:06:17.979 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  0 pending, 12 downloaded,  9 extracted, (97 MB/106 MB)
+00:06:17.981 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pulling image layers:  0 pending, 12 downloaded, 10 extracted, (97 MB/106 MB)
+00:06:17.982 [docker-java-stream--180489640] INFO tc.postgres:16-alpine -- Pull complete. 12 layers, pulled in 2s (downloaded 97 MB at 48 MB/s)
+00:06:17.982 [main] INFO tc.postgres:16-alpine -- Image postgres:16-alpine pull took PT3.300424268S
+00:06:18.216 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.losandes.mediturno.pacientes.MsPacientesApplication for test class cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT
+00:06:18.390 [main] INFO tc.postgres:16-alpine -- Creating container for image: postgres:16-alpine
+00:06:18.929 [main] INFO tc.postgres:16-alpine -- Container postgres:16-alpine is starting: 59d3d5bd48344a626f45ddcd62b4a55e93acf25b2467ccc8396f379965f2432d
+00:06:20.347 [main] INFO tc.postgres:16-alpine -- Container postgres:16-alpine started in PT1.957103401S
+00:06:20.348 [main] INFO tc.postgres:16-alpine -- Container is started (JDBC URL: jdbc:postgresql://localhost:32769/mediturno_pacientes?loggerLevel=OFF)
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-06T00:06:21.939Z  INFO 2641 --- [ms-pacientes] [           main] c.l.m.p.c.PacientesProveedorPactIT       : Starting PacientesProveedorPactIT using Java 17.0.21.1 with PID 2641 (started by runner in /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes)
+2026-12-06T00:06:21.941Z  INFO 2641 --- [ms-pacientes] [           main] c.l.m.p.c.PacientesProveedorPactIT       : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T00:06:23.607Z  INFO 2641 --- [ms-pacientes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T00:06:23.757Z  INFO 2641 --- [ms-pacientes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 141 ms. Found 1 JPA repository interface.
+2026-12-06T00:06:24.669Z  INFO 2641 --- [ms-pacientes] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-06T00:06:24.686Z  INFO 2641 --- [ms-pacientes] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T00:06:24.687Z  INFO 2641 --- [ms-pacientes] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-12-06T00:06:24.763Z  INFO 2641 --- [ms-pacientes] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06T00:06:24.764Z  INFO 2641 --- [ms-pacientes] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2422 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-06T00:06:25.157Z  INFO 2641 --- [ms-pacientes] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T00:06:25.216Z  INFO 2641 --- [ms-pacientes] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-06T00:06:25.253Z  INFO 2641 --- [ms-pacientes] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T00:06:25.580Z  INFO 2641 --- [ms-pacientes] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T00:06:25.621Z  INFO 2641 --- [ms-pacientes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T00:06:25.843Z  INFO 2641 --- [ms-pacientes] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2abdaba1
+2026-12-06T00:06:25.845Z  INFO 2641 --- [ms-pacientes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T00:06:26.966Z  INFO 2641 --- [ms-pacientes] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T00:06:26.994Z  WARN 2641 --- [ms-pacientes] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-12-06T00:06:26.994Z  WARN 2641 --- [ms-pacientes] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "paciente" does not exist, skipping
+2026-12-06T00:06:27.011Z  INFO 2641 --- [ms-pacientes] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T00:06:28.667Z  INFO 2641 --- [ms-pacientes] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-06T00:06:28.975Z  INFO 2641 --- [ms-pacientes] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 44373 (http) with context path '/'
+2026-12-06T00:06:29.003Z  INFO 2641 --- [ms-pacientes] [           main] c.l.m.p.c.PacientesProveedorPactIT       : Started PacientesProveedorPactIT in 7.507 seconds (process running for 19.819)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T00:06:30.334Z  INFO 2641 --- [ms-pacientes] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'existe el paciente 5.555.555-5':SETUP
+
+Verifying a pact between ms-reservas and ms-pacientes
+  [Using File ../contratos/pacts/ms-reservas-ms-pacientes.json]
+  Given existe el paciente 5.555.555-5
+  una consulta por el padrón completo
+2026-12-06T00:06:30.604Z  WARN 2641 --- [ms-pacientes] [       Thread-6] au.com.dius.pact.core.support.Metrics    : 
+            Please note: we are tracking events anonymously to gather important usage statistics like JVM version
+            and operating system. To disable tracking, set the 'pact_do_not_track' system property or environment
+            variable to 'true'.
+            
+2026-12-06T00:06:30.759Z  INFO 2641 --- [ms-pacientes] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T00:06:30.760Z  INFO 2641 --- [ms-pacientes] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T00:06:30.761Z  INFO 2641 --- [ms-pacientes] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+    returns a response which
+      has status code 200 (OK)
+      has a matching body (FAILED)
+
+Failures:
+
+1) Verifying a pact between ms-reservas and ms-pacientes - una consulta por el padrón completo has a matching body
+
+    1.1) body: $[0] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        +  "fechaNacimiento": "1986-09-17",
+          "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "rut": "5.555.555-5",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "B"
+        }
+
+
+    1.2) body: $[1] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1990-01-05",
+        +  "nombre": "Luis C\u00E1rcamo Vidal",
+        +  "rut": "6.666.666-6",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "A"
+        }
+
+
+    1.3) body: $[2] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1978-11-30",
+        +  "nombre": "Marta Espinoza R\u00EDos",
+        +  "rut": "7.777.777-7",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "C"
+        }
+
+
+    1.4) body: $[3] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1969-04-22",
+        +  "nombre": "Jorge Tapia Molina",
+        +  "rut": "8.888.888-8",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "D"
+        }
+
+
+    1.5) body: $[4] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1995-07-14",
+        +  "nombre": "Ana Bustos Leiva",
+        +  "rut": "9.999.999-9",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.6) body: $[5] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1982-02-28",
+        +  "nombre": "Pedro Salas N\u00FA\u00F1ez",
+        +  "rut": "10.101.010-1",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.7) body: $[6] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1975-06-03",
+        +  "nombre": "Carmen Rojas Pinto",
+        +  "rut": "11.111.111-1",
+        +  "tipoPrevision": "PARTICULAR",
+        +  "tramoFonasa": null
+        }
+
+
+    1.8) body: $[7] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "2001-12-19",
+        +  "nombre": "Diego Mu\u00F1oz Herrera",
+        +  "rut": "12.121.212-2",
+        +  "tipoPrevision": "PARTICULAR",
+        +  "tramoFonasa": null
+        }
+
+
+    1.9) body: $[8] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1961-09-17",
+        +  "nombre": "Elena Vargas Soto",
+        +  "rut": "13.131.313-3",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "B"
+        }
+
+
+    1.10) body: $[9] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1955-03-08",
+        +  "nombre": "Ra\u00FAl Contreras D\u00EDaz",
+        +  "rut": "14.141.414-4",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "C"
+        }
+
+
+    1.11) body: $[10] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1961-09-18",
+        +  "nombre": "Sof\u00EDa Miranda C\u00E1ceres",
+        +  "rut": "15.151.515-5",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.12) body: $[11] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "2019-05-11",
+        +  "nombre": "Tom\u00E1s Reyes Alarc\u00F3n",
+        +  "rut": "16.161.616-6",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "A"
+        }
+
+
+
+2026-12-06T00:06:31.025Z  WARN 2641 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-06T00:06:31.025Z  WARN 2641 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una consulta por un paciente del padrón
+2026-12-06T00:06:31.025Z  WARN 2641 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una consulta por un RUT que no está en el padrón
+2026-12-06T00:06:31.065Z  INFO 2641 --- [ms-pacientes] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'existe el paciente 5.555.555-5':SETUP
+
+Verifying a pact between ms-reservas and ms-pacientes
+  [Using File ../contratos/pacts/ms-reservas-ms-pacientes.json]
+  Given existe el paciente 5.555.555-5
+  una consulta por un paciente del padrón
+    returns a response which
+      has status code 200 (OK)
+      has a matching body (FAILED)
+
+Failures:
+
+1) Verifying a pact between ms-reservas and ms-pacientes - una consulta por un paciente del padrón has a matching body
+
+    1.1) body: $ Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        +  "fechaNacimiento": "1986-09-17",
+          "nombre": "Rosa Fuentes Aravena",
+          "prevision": "FONASA",
+          "rut": "5.555.555-5",
+          "tramoFonasa": "B"
+        }
+
+
+
+2026-12-06T00:06:31.132Z  WARN 2641 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-06T00:06:31.133Z  WARN 2641 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una consulta por un RUT que no está en el padrón
+2026-12-06T00:06:31.146Z  INFO 2641 --- [ms-pacientes] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'no existe el paciente 99.999.999-9':SETUP
+
+Verifying a pact between ms-reservas and ms-pacientes
+  [Using File ../contratos/pacts/ms-reservas-ms-pacientes.json]
+  Given no existe el paciente 99.999.999-9
+  una consulta por un RUT que no está en el padrón
+    returns a response which
+      has status code 404 (OK)
+      has a matching body (OK)
+2026-12-06T00:06:31.180Z  WARN 2641 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Skipping publishing of verification results as it has been disabled (pact.verifier.publishResults is not 'true')
+[ERROR] Tests run: 3, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 20.78 s <<< FAILURE! -- in cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT
+[ERROR] cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT.verificarInteraccion(PactVerificationContext)[1] -- Time elapsed: 1.395 s <<< FAILURE!
+java.lang.AssertionError: 
+ms-reservas - Upon una consulta por el padrón completo 
+Failures:
+
+1) Verifying a pact between ms-reservas and ms-pacientes - una consulta por el padrón completo has a matching body
+
+    1.1) body: $[0] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        +  "fechaNacimiento": "1986-09-17",
+          "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "rut": "5.555.555-5",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "B"
+        }
+
+
+    1.2) body: $[1] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1990-01-05",
+        +  "nombre": "Luis C\u00E1rcamo Vidal",
+        +  "rut": "6.666.666-6",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "A"
+        }
+
+
+    1.3) body: $[2] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1978-11-30",
+        +  "nombre": "Marta Espinoza R\u00EDos",
+        +  "rut": "7.777.777-7",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "C"
+        }
+
+
+    1.4) body: $[3] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1969-04-22",
+        +  "nombre": "Jorge Tapia Molina",
+        +  "rut": "8.888.888-8",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "D"
+        }
+
+
+    1.5) body: $[4] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1995-07-14",
+        +  "nombre": "Ana Bustos Leiva",
+        +  "rut": "9.999.999-9",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.6) body: $[5] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1982-02-28",
+        +  "nombre": "Pedro Salas N\u00FA\u00F1ez",
+        +  "rut": "10.101.010-1",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.7) body: $[6] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1975-06-03",
+        +  "nombre": "Carmen Rojas Pinto",
+        +  "rut": "11.111.111-1",
+        +  "tipoPrevision": "PARTICULAR",
+        +  "tramoFonasa": null
+        }
+
+
+    1.8) body: $[7] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "2001-12-19",
+        +  "nombre": "Diego Mu\u00F1oz Herrera",
+        +  "rut": "12.121.212-2",
+        +  "tipoPrevision": "PARTICULAR",
+        +  "tramoFonasa": null
+        }
+
+
+    1.9) body: $[8] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1961-09-17",
+        +  "nombre": "Elena Vargas Soto",
+        +  "rut": "13.131.313-3",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "B"
+        }
+
+
+    1.10) body: $[9] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1955-03-08",
+        +  "nombre": "Ra\u00FAl Contreras D\u00EDaz",
+        +  "rut": "14.141.414-4",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "C"
+        }
+
+
+    1.11) body: $[10] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1961-09-18",
+        +  "nombre": "Sof\u00EDa Miranda C\u00E1ceres",
+        +  "rut": "15.151.515-5",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.12) body: $[11] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "2019-05-11",
+        +  "nombre": "Tom\u00E1s Reyes Alarc\u00F3n",
+        +  "rut": "16.161.616-6",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "A"
+        }
+
+
+
+	at au.com.dius.pact.provider.junit5.PactVerificationContext.verifyInteraction(PactVerificationContext.kt:75)
+	at cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT.verificarInteraccion(PacientesProveedorPactIT.java:57)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT.verificarInteraccion(PactVerificationContext)[2] -- Time elapsed: 0.077 s <<< FAILURE!
+java.lang.AssertionError: 
+ms-reservas - Upon una consulta por un paciente del padrón 
+Failures:
+
+1) Verifying a pact between ms-reservas and ms-pacientes - una consulta por un paciente del padrón has a matching body
+
+    1.1) body: $ Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        +  "fechaNacimiento": "1986-09-17",
+          "nombre": "Rosa Fuentes Aravena",
+          "prevision": "FONASA",
+          "rut": "5.555.555-5",
+          "tramoFonasa": "B"
+        }
+
+
+
+	at au.com.dius.pact.provider.junit5.PactVerificationContext.verifyInteraction(PactVerificationContext.kt:75)
+	at cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT.verificarInteraccion(PacientesProveedorPactIT.java:57)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   PacientesProveedorPactIT.verificarInteraccion:57 ms-reservas - Upon una consulta por el padrón completo 
+Failures:
+
+1) Verifying a pact between ms-reservas and ms-pacientes - una consulta por el padrón completo has a matching body
+
+    1.1) body: $[0] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        +  "fechaNacimiento": "1986-09-17",
+          "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "rut": "5.555.555-5",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "B"
+        }
+
+
+    1.2) body: $[1] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1990-01-05",
+        +  "nombre": "Luis C\u00E1rcamo Vidal",
+        +  "rut": "6.666.666-6",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "A"
+        }
+
+
+    1.3) body: $[2] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1978-11-30",
+        +  "nombre": "Marta Espinoza R\u00EDos",
+        +  "rut": "7.777.777-7",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "C"
+        }
+
+
+    1.4) body: $[3] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1969-04-22",
+        +  "nombre": "Jorge Tapia Molina",
+        +  "rut": "8.888.888-8",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "D"
+        }
+
+
+    1.5) body: $[4] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1995-07-14",
+        +  "nombre": "Ana Bustos Leiva",
+        +  "rut": "9.999.999-9",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.6) body: $[5] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1982-02-28",
+        +  "nombre": "Pedro Salas N\u00FA\u00F1ez",
+        +  "rut": "10.101.010-1",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.7) body: $[6] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1975-06-03",
+        +  "nombre": "Carmen Rojas Pinto",
+        +  "rut": "11.111.111-1",
+        +  "tipoPrevision": "PARTICULAR",
+        +  "tramoFonasa": null
+        }
+
+
+    1.8) body: $[7] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "2001-12-19",
+        +  "nombre": "Diego Mu\u00F1oz Herrera",
+        +  "rut": "12.121.212-2",
+        +  "tipoPrevision": "PARTICULAR",
+        +  "tramoFonasa": null
+        }
+
+
+    1.9) body: $[8] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1961-09-17",
+        +  "nombre": "Elena Vargas Soto",
+        +  "rut": "13.131.313-3",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "B"
+        }
+
+
+    1.10) body: $[9] Actual map is missing the following keys: prevision
+
+        {
+        -  "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "convenioEmpresa": true,
+        +  "fechaNacimiento": "1955-03-08",
+        +  "nombre": "Ra\u00FAl Contreras D\u00EDaz",
+        +  "rut": "14.141.414-4",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "C"
+        }
+
+
+    1.11) body: $[10] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "1961-09-18",
+        +  "nombre": "Sof\u00EDa Miranda C\u00E1ceres",
+        +  "rut": "15.151.515-5",
+        +  "tipoPrevision": "ISAPRE",
+        +  "tramoFonasa": null
+        }
+
+
+    1.12) body: $[11] Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        -  "nombre": "Rosa Fuentes Aravena",
+        -  "prevision": "FONASA",
+        -  "rut": "5.555.555-5"
+        +  "fechaNacimiento": "2019-05-11",
+        +  "nombre": "Tom\u00E1s Reyes Alarc\u00F3n",
+        +  "rut": "16.161.616-6",
+        +  "tipoPrevision": "FONASA",
+        +  "tramoFonasa": "A"
+        }
+
+
+
+[ERROR]   PacientesProveedorPactIT.verificarInteraccion:57 ms-reservas - Upon una consulta por un paciente del padrón 
+Failures:
+
+1) Verifying a pact between ms-reservas and ms-pacientes - una consulta por un paciente del padrón has a matching body
+
+    1.1) body: $ Actual map is missing the following keys: prevision
+
+        {
+          "convenioEmpresa": false,
+        -  "fechaNacimiento": "2026-12-06",
+        +  "fechaNacimiento": "1986-09-17",
+          "nombre": "Rosa Fuentes Aravena",
+          "prevision": "FONASA",
+          "rut": "5.555.555-5",
+          "tramoFonasa": "B"
+        }
+
+
+
+[INFO] 
+[ERROR] Tests run: 3, Failures: 2, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-pacientes ---
+[INFO] Loading execution data file /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-pacientes' with 14 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-pacientes ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for mediturno-release-2.1 2.1.0:
+[INFO] 
+[INFO] mediturno-release-2.1 .............................. SUCCESS [  1.202 s]
+[INFO] ms-tarificacion .................................... SUCCESS [ 19.053 s]
+[INFO] ms-pacientes ....................................... FAILURE [ 24.160 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  44.766 s
+[INFO] Finished at: 2026-12-06T00:06:32Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-failsafe-plugin:3.2.5:verify (default) on project ms-pacientes: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/runner/work/pds-mediturno-release-2.1/pds-mediturno-release-2.1/ms-pacientes/target/failsafe-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :ms-pacientes
+##[error]Process completed with exit code 1.
