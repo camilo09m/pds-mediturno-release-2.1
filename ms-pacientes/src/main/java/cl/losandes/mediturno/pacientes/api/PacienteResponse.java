@@ -13,7 +13,7 @@ import java.time.LocalDate;
 public record PacienteResponse(String rut,
                                String nombre,
                                LocalDate fechaNacimiento,
-                               String tipoPrevision,
+                               String prevision,
                                String tramoFonasa,
                                boolean convenioEmpresa) {
 
