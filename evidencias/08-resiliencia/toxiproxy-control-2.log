@@ -1,0 +1,132 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24791 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-snapshots (https://maven.java.net/content/repositories/snapshots): (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] Loaded 24779 auto-discovered prefixes for remote repository google-maven-central-copy (prefixes-google-maven-central-copy.txt)
+[INFO] Loaded 24791 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cris/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-reservas ---
+[INFO] Building jar: /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-reservas ---
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+dic 07, 2026 12:12:46 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 07, 2026 12:12:46 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 07, 2026 12:12:46 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.integracion.ToxiproxyControlIT
+12:12:48.161 [ForkJoinPool-1-worker-1] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+12:12:48.165 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+12:12:48.173 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.4
+12:12:48.412 [ForkJoinPool-1-worker-1] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+12:12:48.629 [ForkJoinPool-1-worker-1] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+12:12:48.631 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+12:12:48.641 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.9.3
+  API Version: 1.56
+  Operating System: Artix Linux
+  Total Memory: 15758 MB
+12:12:48.704 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+12:12:48.799 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: f96ac2652855cfe832d498446b2646cc756b874b949ecca5bc8f0e513e32afce
+12:12:48.974 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT0.270553738S
+12:12:48.978 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+12:12:48.978 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+12:12:48.979 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+12:12:48.979 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/sshd:1.3.0 -- Creating container for image: testcontainers/sshd:1.3.0
+12:12:49.002 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/sshd:1.3.0 -- Container testcontainers/sshd:1.3.0 is starting: cca40633b5020279eea724337c15bd4997bf86a3d692cfe259e7487b6d7406e4
+12:12:49.146 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/sshd:1.3.0 -- Container testcontainers/sshd:1.3.0 started in PT0.167380563S
+12:12:49.254 [ForkJoinPool-1-worker-1] INFO tc.ghcr.io/shopify/toxiproxy:2.5.0 -- Creating container for image: ghcr.io/shopify/toxiproxy:2.5.0
+12:12:49.305 [ForkJoinPool-1-worker-1] INFO tc.ghcr.io/shopify/toxiproxy:2.5.0 -- Container ghcr.io/shopify/toxiproxy:2.5.0 is starting: 9cdd25dcb615cb8208e5905b732a9ee919d1b5425085405f14e0503d51dd1294
+12:12:49.639 [ForkJoinPool-1-worker-1] INFO org.testcontainers.containers.wait.strategy.HttpWaitStrategy -- /exciting_lichterman: Waiting for 60 seconds for URL: http://localhost:32805/version (where port 32805 maps to container port 8474)
+12:12:49.645 [ForkJoinPool-1-worker-1] INFO tc.ghcr.io/shopify/toxiproxy:2.5.0 -- Container ghcr.io/shopify/toxiproxy:2.5.0 started in PT0.39166088S
+12:12:49.699 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseToxiproxy -- Toxiproxy ghcr.io/shopify/toxiproxy:2.5.0 en localhost:32805; proxy validador -> host.testcontainers.internal:46055
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-07T12:12:50.049-03:00  WARN 3099 --- [ms-reservas] [Pool-1-worker-1] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/home/cris/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+	jar:file:/home/cris/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-07T12:12:50.065-03:00  INFO 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.ToxiproxyControlIT   : Starting ToxiproxyControlIT using Java 21.0.13.0.3 with PID 3099 (started by cris in /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas)
+2026-12-07T12:12:50.066-03:00  INFO 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.ToxiproxyControlIT   : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T12:12:50.937-03:00  INFO 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.ToxiproxyControlIT   : Started ToxiproxyControlIT in 1.21 seconds (process running for 5.054)
+WARNING: A Java agent has been loaded dynamically (/home/cris/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-07T12:12:51.701-03:00  INFO 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : control sin toxic | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:46055","enabled":true,"Logger":{},"toxics":[]} | toxics: []
+2026-12-07T12:12:52.122-03:00  INFO 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: latencia 3100 ms | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:46055","enabled":true,"Logger":{},"toxics":[{"attributes":{"latency":3100,"jitter":0},"name":"latencia","type":"latency","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"latency":3100,"jitter":0},"name":"latencia","type":"latency","stream":"downstream","toxicity":1}]
+2026-12-07T12:12:55.129-03:00  WARN 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:32806/prevision/11.111.111-1": Read timed out. La reserva continúa sin verificación previsional.
+2026-12-07T12:12:55.139-03:00  INFO 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic quitado: latencia | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:46055","enabled":true,"Logger":{},"toxics":[]} | toxics: []
+2026-12-07T12:12:55.192-03:00  INFO 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: latencia 3100 ms | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:46055","enabled":true,"Logger":{},"toxics":[{"attributes":{"latency":3100,"jitter":0},"name":"latencia","type":"latency","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"latency":3100,"jitter":0},"name":"latencia","type":"latency","stream":"downstream","toxicity":1}]
+2026-12-07T12:12:58.197-03:00  WARN 3099 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:32806/prevision/11.111.111-1": Read timed out. La reserva continúa sin verificación previsional.
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.22 s -- in cl.losandes.mediturno.reservas.integracion.ToxiproxyControlIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-reservas ---
+[INFO] Loading execution data file /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-reservas' with 67 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-reservas ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  16.109 s
+[INFO] Finished at: 2026-12-07T12:12:58-03:00
+[INFO] ------------------------------------------------------------------------
