@@ -1,6 +1,6 @@
 # 10 · Selección de regresión (Parte B)
 
-Evidencia de las dos técnicas de *Regression Test Selection* aplicadas sobre la suite heredada de E2.
+Evidencia de las dos técnicas de *Regression Test Selection* aplicadas sobre la suite heredada de E2, de su comparación y del conjunto final adoptado.
 
 | Archivo | Issue | Contenido |
 |---|---|---|
@@ -8,5 +8,8 @@ Evidencia de las dos técnicas de *Regression Test Selection* aplicadas sobre la
 | `E3-25_TIA_Seleccion_Resumen.md` | #25 | Resumen de la selección por Test Impact Analysis: 46 de 49 casos |
 | `E3-25_TIA_Seleccion.md` | #25 | Trazado completo caso → prueba → operaciones → código modificado, e inventario de cambios |
 | `diff-ms-reservas-2.0-vs-2.1.txt` | #25 | Salida de `git diff --no-index --stat` entre el código de producción de `ms-reservas` 2.0 y el Release 2.1 (46 archivos, +1603 / −34) |
+| `E3-26_Comparacion_Conjunto_Final.md` | #26 | Comparación manual vs. TIA, criterio y conjunto final (25 casos, reducción del 49 %) y riesgo residual |
+| `Duraciones_E2_Medicion.md` | #26 | Método de medición de las duraciones, corridas realizadas y limitaciones |
+| `Duraciones_E2_medidas.csv` | #26 | Duración medida por caso, con su clase, método y corrida de origen |
 
-Las dos selecciones se registran en la hoja `Seleccion_Priorizacion`, en las columnas *¿Selección manual?* y *¿Selección por TIA?*. La comparación entre ambas y el conjunto final corresponden a #26.
+Los resultados se registran en la hoja `Seleccion_Priorizacion`, en las columnas *Duración (s)*, *¿Selección manual?*, *¿Selección por TIA?* y *¿En conjunto final?*.
