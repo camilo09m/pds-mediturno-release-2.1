@@ -1,0 +1,47 @@
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/MsReservasApplication.java                                      |   2 +
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/api/ManejadorDeErrores.java                                     |  30 ++++++++++++++-
+ /dev/null => pds-mediturno-release-2.1/ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/Notificador.java   |  14 +++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/PublicadorEventos.java                                |  18 +++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/RegistroIdempotencia.java                             |  20 ++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/RegistroOfertas.java                                  |  26 +++++++++++++
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/aplicacion/RepositorioReservas.java                             |  14 +++++++
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/aplicacion/ReservaService.java                                  |  94 +++++++++++++++++++++++++++++++++++++--------
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/ValidadorPrevision.java                               |  27 +++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/eventos/ConfirmacionPago.java                         |  25 ++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/eventos/ReservaEvento.java                            |  44 +++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/eventos/SolicitudNotificacion.java                    |  34 +++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/eventos/TipoEventoReserva.java                        |  14 +++++++
+ .../null => pds-mediturno-release-2.1/ms-reservas/src/main/java/cl/losandes/mediturno/reservas/aplicacion/eventos/Topics.java |  29 ++++++++++++++
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/dominio/CalendarioAtencion.java                                 |   6 ++-
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/dominio/MaquinaEstados.java                                     |   2 +-
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/dominio/PoliticaAnulacion.java                                  |   4 +-
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/dominio/Reserva.java                                            |  64 ++++++++++++++++++++++++++++---
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/infraestructura/CargaInicial.java                               |   2 +
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/infraestructura/ConfiguracionAplicacion.java                    |  74 +++++++++++++++++++++++++++++++++---
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/infraestructura/Mapeador.java                                   |   5 ++-
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/NotificadorPorEventos.java                       |  42 ++++++++++++++++++++
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/infraestructura/RepositorioPacientesJpa.java                    |   2 +
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/infraestructura/RepositorioReservasJpa.java                     |   6 +++
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/infraestructura/ReservaEntity.java                              |  14 ++++++-
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/infraestructura/ReservaJpaRepository.java                       |  17 +++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/ReservaServiceOrquestado.java                    | 137 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/TareaVencerOfertas.java                          |  39 +++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/clientes/ConfiguracionClientes.java              |  52 +++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/clientes/Contratos.java                          |  58 ++++++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/clientes/RepositorioPacientesHttp.java           | 100 ++++++++++++++++++++++++++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/clientes/ServicioNoDisponibleException.java      |  16 ++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/clientes/TarificadorHttp.java                    |  76 +++++++++++++++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/clientes/ValidadorPrevisionHttp.java             |  62 ++++++++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/clientes/ValidadorPrevisionPermisivo.java        |  16 ++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/mensajeria/ConfiguracionKafka.java               |  77 +++++++++++++++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/mensajeria/ConsumidorConfirmacionesPago.java     |  86 +++++++++++++++++++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/mensajeria/EventoDeIntegracion.java              |  16 ++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/mensajeria/PublicadorKafka.java                  |  49 ++++++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/mensajeria/PublicadorNulo.java                   |  27 +++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/mensajeria/PuenteDeEventos.java                  |  28 ++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/redis/RegistroIdempotenciaMemoria.java           |  23 +++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/redis/RegistroIdempotenciaRedis.java             |  34 +++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/redis/RegistroOfertasMemoria.java                |  42 ++++++++++++++++++++
+ .../ms-reservas/src/main/java/cl/losandes/mediturno/reservas/infraestructura/redis/RegistroOfertasRedis.java                  |  68 +++++++++++++++++++++++++++++++++
+ .../ms-reservas}/src/main/java/cl/losandes/mediturno/reservas/web/ReservaWebController.java                                   |   2 +-
+ 46 files changed, 1603 insertions(+), 34 deletions(-)
