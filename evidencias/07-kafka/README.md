@@ -18,7 +18,7 @@ mvn -B -pl ms-reservas verify -Dit.test=<Clase> -Dtest=NoExiste -Dsurefire.failI
 |---|---|---|
 | Imagen del broker | `confluentinc/cp-kafka:7.7.0` (Kafka 3.7, un solo broker) | `BaseIntegracion` |
 | Testcontainers | 1.21.4 | `pom.xml` |
-| Arranque | Una vez por JVM, en el bloque estático de `BaseIntegracion` (3 a 9 s según la caché de imágenes) | `BaseIntegracion` |
+| Arranque | Una vez por JVM, en el bloque estático de `BaseIntegracion` (5,5 a 5,8 s con todos los contenedores, de los cuales Kafka toma 2,9 a 3,3 s, según los logs) | `BaseIntegracion` |
 | Particiones por topic | 3 | `mediturno.kafka.particiones` |
 | Réplicas | 1 | `mediturno.kafka.replicas` |
 | Grupo del consumidor | `ms-reservas` | `mediturno.kafka.grupo-consumidor` |
