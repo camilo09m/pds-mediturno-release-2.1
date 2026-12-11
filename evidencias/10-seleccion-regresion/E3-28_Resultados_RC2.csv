@@ -1,0 +1,50 @@
+﻿Caso;Corrida;Clase;Metodo;Resultado;Duracion_s;Mensaje
+CP-01;1 (24 casos);NuevaReservaUiTest;cp01_crearReservaQuedaEnBorrador;PASA;1,52;
+CP-03;1 (24 casos);ListaDeEsperaUiTest;cp03_listaDeEsperaSePromueveAlAnularLaActiva;FALLA;4,49; expected: "CONFIRMADA" but was: "EN_ESPERA"
+CP-04;1 (24 casos);MultaAnulacionUiTest;cp04_multaSegunAnticipacion(int, int)[1];PASA;4,85;
+CP-04;1 (24 casos);MultaAnulacionUiTest;cp04_multaSegunAnticipacion(int, int)[2];PASA;1,84;
+CP-04;1 (24 casos);MultaAnulacionUiTest;cp04_multaSegunAnticipacion(int, int)[3];PASA;1,90;
+CP-05;1 (24 casos);ModificarHoraUiTest;cp05_tercerCambioDeHoraSeRechaza;ERROR;32,09;Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (C:\Users\shado\AppData\L
+CP-05;2 (reintento de 7 casos);ModificarHoraUiTest;cp05_tercerCambioDeHoraSeRechaza;ERROR;34,32;Error { message='Timeout 30000ms exceeded. name='TimeoutError stack='TimeoutError: Timeout 30000ms exceeded. at ProgressController.run (C:\Users\shado\AppData\L
+CP-06;1 (24 casos);ReservaDuplicadaUiTest;cp06_segundaReservaMismoDiaSeRechaza;PASA;2,64;
+CP-07;1 (24 casos);TopeReservasActivasUiTest;cp07_cuartaReservaActivaSeRechaza;PASA;2,48;
+CP-08;1 (24 casos);BloqueoPorInasistenciasUiTest;cp08_tresInasistenciasBloqueanReservaPorWeb;FALLA;27,06; Expecting actual: "http://127.0.0.1:8082/reservas/46" to contain: "/reservas/nueva" 
+CP-08;2 (reintento de 7 casos);BloqueoPorInasistenciasUiTest;cp08_tresInasistenciasBloqueanReservaPorWeb;FALLA;13,76; Expecting actual: "http://127.0.0.1:8082/reservas/83" to contain: "/reservas/nueva" 
+CP-10;1 (24 casos);ListaDeEsperaApiTest;cp10_confirmarEnEsperaSinCupo;ERROR;30,58;Connection reset
+CP-10;2 (reintento de 7 casos);ListaDeEsperaApiTest;cp10_confirmarEnEsperaSinCupo;PASA;4,88;
+CP-11;1 (24 casos);ListaDeEsperaApiTest;cp11_anularEnEsperaSinMulta;OMITIDA;0,00;
+CP-14;1 (24 casos);AnulacionEstadosApiTest;cp14_anularAtendidaSeRechaza;FALLA;12,08;[creacion de paciente: {"timestamp":"2026-12-11T18:14:34.626+00:00","status":500,"error":"Internal Server Error","path":"/api/pacientes"}] expected: 409 but was
+CP-14;2 (reintento de 7 casos);AnulacionEstadosApiTest;cp14_anularAtendidaSeRechaza;ERROR;34,32;Connection reset
+CP-14;3 (CP-14 solo);AnulacionEstadosApiTest;cp14_anularAtendidaSeRechaza;ERROR;32,23;Connection reset
+CP-16;1 (24 casos);EscenariosPositivosApiTest;cp16_crearYConsultarReservaValida;PASA;0,42;
+CP-19;1 (24 casos);EscenariosPositivosApiTest;cp19_anulacionMayorCuatroHorasSinMulta;PASA;5,96;
+CP-26;1 (24 casos);ListaDeEsperaApiTest;cp26_crearEnBloqueOcupadoQuedaEnEspera;PASA;0,70;
+CP-27;1 (24 casos);ListaDeEsperaApiTest;cp27_anularPrimeraPromueveEnEspera;FALLA;0,61;[confirmar oferta: {"codigo":"RES-11-SIN-OFERTA","mensaje":"La reserva está en lista de espera y no tiene un cupo ofrecido.","estado":409,"ruta":"/api/reservas/
+CP-30;1 (24 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[1];PASA;1,30;
+CP-30;1 (24 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[2];PASA;0,73;
+CP-30;1 (24 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[3];ERROR;30,41;Connection reset
+CP-30;1 (24 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[4];PASA;4,54;
+CP-30;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[1];PASA;1,12;
+CP-30;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[2];PASA;0,72;
+CP-30;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[3];PASA;0,72;
+CP-30;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera(Caso)[4];PASA;1,35;
+CP-33;1 (24 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[1];ERROR;30,31;Connection reset
+CP-33;1 (24 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[2];PASA;2,92;
+CP-33;1 (24 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[3];PASA;1,11;
+CP-33;1 (24 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[4];PASA;0,70;
+CP-33;1 (24 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[5];PASA;0,52;
+CP-33;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[1];PASA;0,79;
+CP-33;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[2];PASA;1,15;
+CP-33;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[3];ERROR;30,32;Connection reset
+CP-33;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[4];PASA;0,68;
+CP-33;2 (reintento de 7 casos);TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida(Caso)[5];PASA;0,35;
+CP-36;1 (24 casos);SecuenciasCriticasApiTest;cp36_promoverYLuegoInasistencia;FALLA;1,39;[confirmar oferta: {"codigo":"RES-11-SIN-OFERTA","mensaje":"La reserva está en lista de espera y no tiene un cupo ofrecido.","estado":409,"ruta":"/api/reservas/
+CP-37;1 (24 casos);SecuenciasCriticasApiTest;cp37_promoverYLuegoAnular;FALLA;1,17;[confirmar oferta: {"codigo":"RES-11-SIN-OFERTA","mensaje":"La reserva está en lista de espera y no tiene un cupo ofrecido.","estado":409,"ruta":"/api/reservas/
+CP-38;1 (24 casos);SecuenciasCriticasApiTest;cp38_promoverYLuegoModificar;FALLA;1,87;[confirmar oferta: {"codigo":"RES-11-SIN-OFERTA","mensaje":"La reserva está en lista de espera y no tiene un cupo ofrecido.","estado":409,"ruta":"/api/reservas/
+CP-39;1 (24 casos);SecuenciasCriticasApiTest;cp39_modificarConfirmadaYLuegoAnular;PASA;4,16;
+CP-44;1 (24 casos);SecuenciasCriticasApiTest;cp44_anularEnEsperaNoPromueveOtraEnEspera;PASA;1,47;
+CP-45;1 (24 casos);ValoresLimiteAnulacionApiTest;cp45_anular240MinutosMulta30;ERROR;30,12;Connection reset
+CP-45;2 (reintento de 7 casos);ValoresLimiteAnulacionApiTest;cp45_anular240MinutosMulta30;FALLA;0,26; expected: 6250 but was: 0
+CP-46;1 (24 casos);ValoresLimiteAnulacionApiTest;cp46_anular239MinutosMulta30;FALLA;0,41; expected: 6250 but was: 0
+CP-47;1 (24 casos);ValoresLimiteAnulacionApiTest;cp47_anular60MinutosMulta30;PASA;0,33;
+CP-48;1 (24 casos);ValoresLimiteAnulacionApiTest;cp48_anular59MinutosMulta50;PASA;0,32;

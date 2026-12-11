@@ -1,6 +1,6 @@
 # 10 · Selección de regresión (Parte B)
 
-Evidencia de las dos técnicas de *Regression Test Selection* aplicadas sobre la suite heredada de E2, de su comparación, del conjunto final adoptado y de su priorización.
+Evidencia de las dos técnicas de *Regression Test Selection* aplicadas sobre la suite heredada de E2, de su comparación, del conjunto final adoptado, de su priorización y del APFD de los tres órdenes.
 
 | Archivo | Issue | Contenido |
 |---|---|---|
@@ -12,5 +12,8 @@ Evidencia de las dos técnicas de *Regression Test Selection* aplicadas sobre la
 | `Duraciones_E2_Medicion.md` | #26 | Método de medición de las duraciones, corridas realizadas y limitaciones |
 | `Duraciones_E2_medidas.csv` | #26 | Duración medida por caso, con su clase, método y corrida de origen |
 | `E3-27_Priorizacion.md` | #27 | Criterio de priorización y justificación de sus pesos, ajuste de probabilidad y orden final de los 25 casos |
+| `E3-28_APFD.md` | #28 | Defectos sembrados en RC2 (`release-2.1-apfd`), casos que los detectan, posiciones y APFD de los órdenes original, aleatorio y priorizado, e interpretación |
+| `E3-28_Deteccion_Acumulada.png` | #28 | Gráfico de detección acumulada de los tres órdenes |
+| `E3-28_Resultados_RC2.csv` | #28 | Resultado por caso y corrida de la ejecución del conjunto final contra RC2 |
 
-Los resultados se registran en la hoja `Seleccion_Priorizacion`, en las columnas *Orden*, *Prob. de falla*, *Duración (s)*, *¿Selección manual?*, *¿Selección por TIA?* y *¿En conjunto final?*.
+Los resultados se registran en la hoja `Seleccion_Priorizacion`, en las columnas *Orden*, *Prob. de falla*, *Duración (s)*, *¿Selección manual?*, *¿Selección por TIA?* y *¿En conjunto final?*, y en la hoja `APFD`.
