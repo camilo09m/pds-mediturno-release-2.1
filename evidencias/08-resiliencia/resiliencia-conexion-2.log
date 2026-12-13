@@ -1,0 +1,108 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24837 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-snapshots (https://maven.java.net/content/repositories/snapshots): (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] Loaded 24812 auto-discovered prefixes for remote repository google-maven-central-copy (prefixes-google-maven-central-copy.txt)
+[INFO] Loaded 24837 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cris/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-reservas ---
+[INFO] Building jar: /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-reservas ---
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+dic 10, 2026 9:11:51 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 10, 2026 9:11:51 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 10, 2026 9:11:51 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.integracion.ResilienciaConexionIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-10T21:11:52.726-03:00  INFO 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaConexionIT          : Cola llena tras 2 conexiones previas, puerto 33723
+2026-12-10T21:11:52.741-03:00  WARN 3423 --- [ms-reservas] [Pool-1-worker-1] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/home/cris/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+	jar:file:/home/cris/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-10T21:11:52.753-03:00  INFO 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaConexionIT          : Starting ResilienciaConexionIT using Java 21.0.13.0.3 with PID 3423 (started by cris in /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas)
+2026-12-10T21:11:52.754-03:00  INFO 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaConexionIT          : No active profile set, falling back to 1 default profile: "default"
+2026-12-10T21:11:53.676-03:00  INFO 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaConexionIT          : Started ResilienciaConexionIT in 1.603 seconds (process running for 3.015)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cris/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-10T21:11:55.317-03:00  WARN 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://127.0.0.1:33723/prevision/11.111.111-1": Connect timed out. La reserva continúa sin verificación previsional.
+2026-12-10T21:11:55.360-03:00  INFO 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaConexionIT          : validadorPrevision: degradó en 1032 ms (timeout de conexión 1000 ms, máximo permitido 3200 ms)
+2026-12-10T21:11:56.466-03:00 ERROR 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://127.0.0.1:33723/api/tarificacion/calcular": Connect timed out
+2026-12-10T21:11:56.471-03:00  INFO 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaConexionIT          : tarificacion: degradó en 1040 ms (timeout de conexión 1000 ms, máximo permitido 4600 ms)
+2026-12-10T21:11:57.481-03:00 ERROR 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://127.0.0.1:33723/api/pacientes/11.111.111-1": Connect timed out
+2026-12-10T21:11:57.481-03:00  INFO 3423 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaConexionIT          : pacientes: degradó en 1002 ms (timeout de conexión 1000 ms, máximo permitido 4600 ms)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.770 s -- in cl.losandes.mediturno.reservas.integracion.ResilienciaConexionIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-reservas ---
+[INFO] Loading execution data file /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-reservas' with 67 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-reservas ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.222 s
+[INFO] Finished at: 2026-12-10T21:11:57-03:00
+[INFO] ------------------------------------------------------------------------

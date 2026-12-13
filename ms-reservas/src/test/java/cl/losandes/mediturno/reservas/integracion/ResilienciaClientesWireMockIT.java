@@ -79,8 +79,9 @@ import static org.awaitility.Awaitility.await;
  * el circuito registra exactamente N llamadas fallidas y el servicio recibe exactamente N
  * peticiones.</p>
  *
- * <p>SUPUESTO POR CONFIRMAR: el umbral es inclusivo (la tasa igual al umbral abre el
- * circuito), según la documentación de Resilience4j; {@code application.yml} no lo dice.</p>
+ * <p>Umbral inclusivo: según la documentación de Resilience4j
+ * (https://resilience4j.readme.io/docs/circuitbreaker), el circuito abre cuando la tasa de
+ * fallas es igual o mayor al umbral; {@code application.yml} no lo fija.</p>
  */
 @SpringBootTest(
         classes = {ValidadorPrevisionHttp.class, TarificadorHttp.class, RepositorioPacientesHttp.class,
