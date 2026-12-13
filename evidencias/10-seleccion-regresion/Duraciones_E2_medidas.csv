@@ -1,0 +1,50 @@
+﻿Caso;Clase;Metodo;Invocaciones;Duracion_s;Fuente
+CP-01;NuevaReservaUiTest;cp01_crearReservaQuedaEnBorrador;1;1,502;corrida 2
+CP-02;CicloVidaReservaUiTest;cp02_cicloCompletoTerminaEnAtendida;1;2,153;corrida 2
+CP-03;ListaDeEsperaUiTest;cp03_listaDeEsperaSePromueveAlAnularLaActiva;1;4,902;corrida 2
+CP-04;MultaAnulacionUiTest;cp04_multaSegunAnticipacion;3;6,38;corrida 2
+CP-05;ModificarHoraUiTest;cp05_tercerCambioDeHoraSeRechaza;1;2,421;corrida 2
+CP-06;ReservaDuplicadaUiTest;cp06_segundaReservaMismoDiaSeRechaza;1;2,225;corrida 2
+CP-07;TopeReservasActivasUiTest;cp07_cuartaReservaActivaSeRechaza;1;2,518;corrida 2
+CP-08;BloqueoPorInasistenciasUiTest;cp08_tresInasistenciasBloqueanReservaPorWeb;1;11,594;corrida 2
+CP-09;ModificarHoraApiTest;cp09_modificarBorradorAOtroDia;1;0,52;corrida 3
+CP-10;ListaDeEsperaApiTest;cp10_confirmarEnEsperaSinCupo;1;0,782;corrida 2
+CP-11;ListaDeEsperaApiTest;cp11_anularEnEsperaSinMulta;1;;@Disabled
+CP-12;ModificarHoraApiTest;cp12_modificarConfirmadaAOtroDia;1;0,349;corrida 3
+CP-13;AnulacionEstadosApiTest;cp13_anularEnCursoSeRechaza;1;;@Disabled
+CP-14;AnulacionEstadosApiTest;cp14_anularAtendidaSeRechaza;1;4,545;corrida 3
+CP-15;RelojSimuladoApiTest;cp15_reservaAnteriorAlRelojSimuladoSeRechaza;1;0,101;corrida 2
+CP-16;EscenariosPositivosApiTest;cp16_crearYConsultarReservaValida;1;0,582;corrida 3
+CP-17;EscenariosPositivosApiTest;cp17_listarReservasPorPaciente;1;0,267;corrida 3
+CP-18;EscenariosPositivosApiTest;cp18_cicloCompletoReserva;1;0,421;corrida 3
+CP-19;EscenariosPositivosApiTest;cp19_anulacionMayorCuatroHorasSinMulta;1;0,65;corrida 3
+CP-20;EntradasMalformadasApiTest;cp20_reservaSinRutPaciente;1;2,086;corrida 2
+CP-21;EntradasMalformadasApiTest;cp21_fechaHoraConTipoIncorrecto;1;1,324;corrida 2
+CP-22;EntradasMalformadasApiTest;cp22_jsonSintacticamenteInvalido;1;0,059;corrida 2
+CP-23;EntradasMaliciosasApiTest;cp23_intentoInyeccionNoAlteraRegistros;1;0,465;corrida 3
+CP-24;EntradasMaliciosasApiTest;cp24_nombrePacienteSobredimensionado;1;0,137;corrida 3
+CP-25;AnulacionEstadosApiTest;cp25_anularBorradorSinMulta;1;;@Disabled
+CP-26;ListaDeEsperaApiTest;cp26_crearEnBloqueOcupadoQuedaEnEspera;1;0,599;corrida 2
+CP-27;ListaDeEsperaApiTest;cp27_anularPrimeraPromueveEnEspera;1;0,916;corrida 2
+CP-28;InasistenciaApiTest;cp28_inasistenciaConfirmadaMulta50;1;1,201;corrida 2
+CP-29;TransicionesInvalidasApiTest;cp29_eventosInvalidosDesdeBorrador;3;1,545;corrida 2
+CP-30;TransicionesInvalidasApiTest;cp30_eventosInvalidosDesdeEnEspera;4;1,561;corrida 3
+CP-31;TransicionesInvalidasApiTest;cp31_eventosInvalidosDesdeConfirmada;2;0,494;corrida 3
+CP-32;TransicionesInvalidasApiTest;cp32_eventosInvalidosDesdeEnCurso;4;1,309;corrida 3
+CP-33;TransicionesInvalidasApiTest;cp33_eventosInvalidosDesdeAtendida;5;1,099;corrida 3
+CP-34;TransicionesInvalidasApiTest;cp34_eventosInvalidosDesdeAnulada;6;3,156;corrida 2
+CP-35;TransicionesInvalidasApiTest;cp35_eventosInvalidosDesdeNoAsistida;6;1,284;corrida 3
+CP-36;SecuenciasCriticasApiTest;cp36_promoverYLuegoInasistencia;1;0,99;corrida 3
+CP-37;SecuenciasCriticasApiTest;cp37_promoverYLuegoAnular;1;0,561;corrida 3
+CP-38;SecuenciasCriticasApiTest;cp38_promoverYLuegoModificar;1;0,985;corrida 3
+CP-39;SecuenciasCriticasApiTest;cp39_modificarConfirmadaYLuegoAnular;1;0,6;corrida 3
+CP-40;SecuenciasCriticasApiTest;cp40_modificarConfirmadaYLuegoInasistencia;1;0,265;corrida 3
+CP-41;SecuenciasCriticasApiTest;cp41_modificarBorradorYLuegoAnular;1;;@Disabled
+CP-42;SecuenciasCriticasApiTest;cp42_dosModificacionesConfirmada;1;0,533;corrida 3
+CP-43;SecuenciasCriticasApiTest;cp43_dosModificacionesBorrador;1;0,327;corrida 3
+CP-44;SecuenciasCriticasApiTest;cp44_anularEnEsperaNoPromueveOtraEnEspera;1;0,504;corrida 3
+CP-45;ValoresLimiteAnulacionApiTest;cp45_anular240MinutosMulta30;1;0,377;corrida 2
+CP-46;ValoresLimiteAnulacionApiTest;cp46_anular239MinutosMulta30;1;0,245;corrida 2
+CP-47;ValoresLimiteAnulacionApiTest;cp47_anular60MinutosMulta30;1;0,232;corrida 2
+CP-48;ValoresLimiteAnulacionApiTest;cp48_anular59MinutosMulta50;1;0,23;corrida 2
+CP-49;XssNombrePacienteUiTest;cp49_nombreConHtmlSeMuestraEscapado;1;;@Disabled
