@@ -24,8 +24,12 @@ class ListaDeEsperaUiTest extends BaseUiTest {
         String rutDos = rutNuevo();
         crearPacienteViaApi(rutDos);
 
-        // 1a reserva: ocupa el único cupo del bloque.
-        LocalDateTime bloque = crearReservaConBloqueLibre(rutUno, "CARDIOLOGIA", ahora);
+        // 1a reserva: ocupa el primer cupo de un bloque vacío. El bloque tiene que estar
+        // vacío, no solo con un cupo libre: la prueba ocupa después el segundo cupo.
+        LocalDateTime bloque = bloqueVacio("CARDIOLOGIA", ahora);
+        new NuevaReservaPage(page, BASE_URL)
+                .navegar()
+                .crearReserva(rutUno, "CARDIOLOGIA", bloque, "WEB", false);
         DetalleReservaPage detalleUno = new DetalleReservaPage(page, BASE_URL).esperarCargada();
         assertThat(detalleUno.estado()).isEqualTo("BORRADOR");
         long idUno = idDesdeUrl();

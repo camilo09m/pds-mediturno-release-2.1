@@ -18,7 +18,9 @@ class ModificarHoraUiTest extends BaseUiTest {
     void cp05_tercerCambioDeHoraSeRechaza() {
         LocalDateTime ahora = LocalDateTime.of(2026, 10, 5, 9, 0);
         fijarReloj(ahora);
-        LocalDateTime horaAtencion = bloqueNuevo(ahora);
+        // Las cuatro horas que usa la prueba (9, 11, 12 y 13) tienen que estar vacías: si
+        // otra prueba ocupa una, el cambio se rechaza por RES-CUPO y no por el tope.
+        LocalDateTime horaAtencion = diaConBloquesVacios("PEDIATRIA", ahora, 9, 11, 12, 13).atTime(9, 0);
 
         String rut = rutNuevo();
         crearPacienteViaApi(rut);

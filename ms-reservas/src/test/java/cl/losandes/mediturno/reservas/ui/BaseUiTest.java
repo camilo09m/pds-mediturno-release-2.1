@@ -91,6 +91,65 @@ public abstract class BaseUiTest {
         return dia.atTime(hora, 0);
     }
 
+    /**
+     * Bloque sin ninguna reserva de esa especialidad, consultado en la API antes de usarlo.
+     *
+     * <p>Corrige la flakiness de CP-03, CP-05 y CP-07 (causa raíz: dato compartido). La base
+     * del ambiente es persistente y la comparten las corridas sucesivas y las pruebas que
+     * corren en paralelo. Un bloque sorteado al azar podía tener ya una reserva de otra
+     * prueba, y la operación fallaba con RES-CUPO aunque la regla bajo prueba fuera otra.
+     * Aquí se descartan los bloques ocupados en vez de sortear a ciegas.</p>
+     */
+    protected LocalDateTime bloqueVacio(String especialidad, LocalDateTime ahora) {
+        int hora = ThreadLocalRandom.current().nextInt(9, 17);
+        return diaConBloquesVacios(especialidad, ahora, hora).atTime(hora, 0);
+    }
+
+    /**
+     * Día hábil en que todos los bloques de las horas indicadas están vacíos para la
+     * especialidad. Para pruebas que mueven una misma reserva entre varias horas del día.
+     */
+    protected java.time.LocalDate diaConBloquesVacios(String especialidad, LocalDateTime ahora,
+                                                      int... horas) {
+        java.util.Set<LocalDateTime> ocupados = bloquesOcupados(especialidad);
+        for (int intento = 0; intento < 200; intento++) {
+            java.time.LocalDate dia = bloqueNuevo(ahora).toLocalDate();
+            boolean libres = true;
+            for (int h : horas) {
+                if (ocupados.contains(dia.atTime(h, 0))) {
+                    libres = false;
+                    break;
+                }
+            }
+            if (libres) {
+                return dia;
+            }
+        }
+        throw new AssertionError("No se encontró un día con los bloques " + java.util.Arrays.toString(horas)
+                + " vacíos para " + especialidad);
+    }
+
+    /** Bloques de la especialidad que ya tienen alguna reserva, en cualquier estado. */
+    private java.util.Set<LocalDateTime> bloquesOcupados(String especialidad) {
+        try (Playwright playwright = Playwright.create()) {
+            APIRequestContext api = playwright.request().newContext(
+                    new APIRequest.NewContextOptions().setBaseURL(BASE_URL));
+            APIResponse respuesta = api.get("/api/reservas");
+            assertThat(respuesta.status()).as("listado de reservas").isEqualTo(200);
+            com.fasterxml.jackson.databind.JsonNode lista =
+                    new com.fasterxml.jackson.databind.ObjectMapper().readTree(respuesta.text());
+            java.util.Set<LocalDateTime> ocupados = new java.util.HashSet<>();
+            for (com.fasterxml.jackson.databind.JsonNode r : lista) {
+                if (especialidad.equals(r.path("especialidad").asText())) {
+                    ocupados.add(LocalDateTime.parse(r.path("fechaHoraAtencion").asText()));
+                }
+            }
+            return ocupados;
+        } catch (com.fasterxml.jackson.core.JsonProcessingException e) {
+            throw new IllegalStateException("Respuesta inesperada de /api/reservas", e);
+        }
+    }
+
     /** Crea por UI y reintenta solo si la base persistente ya ocupa el bloque sorteado. */
     protected LocalDateTime crearReservaConBloqueLibre(String rut, String especialidad,
                                                        LocalDateTime ahora) {

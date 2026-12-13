@@ -25,7 +25,7 @@ class TopeReservasActivasUiTest extends BaseUiTest {
         for (String especialidad : new String[] {"MEDICINA_GENERAL", "NUTRICION", "PEDIATRIA"}) {
             new NuevaReservaPage(page, BASE_URL)
                     .navegar()
-                    .crearReserva(rut, especialidad, bloqueNuevo(ahora), "WEB", false);
+                    .crearReserva(rut, especialidad, bloqueVacio(especialidad, ahora), "WEB", false);
             assertThat(page.url()).doesNotContain("/reservas/nueva");
         }
 
