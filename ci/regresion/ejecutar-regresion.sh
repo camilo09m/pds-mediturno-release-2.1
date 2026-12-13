@@ -103,7 +103,7 @@ case "$layer" in
       verify_report it 'PacientesPactTest,TarificacionPactTest' ms-reservas/target/surefire-reports
       test -s contratos/pacts/ms-reservas-ms-pacientes.json
       test -s contratos/pacts/ms-reservas-ms-tarificacion.json
-      extended='PacientesProveedorPactIT,TarificacionProveedorPactIT,KafkaControlIT,IdempotenciaConsumidorIT,KafkaFallasIT,PagoSobreReservaAnuladaIT,ToxiproxyControlIT,ResilienciaToxiproxyIT,ResilienciaClientesWireMockIT'
+      extended='PacientesProveedorPactIT,TarificacionProveedorPactIT,KafkaControlIT,IdempotenciaConsumidorIT,KafkaFallasIT,PagoSobreReservaAnuladaIT,ToxiproxyControlIT,ResilienciaToxiproxyIT,ResilienciaClientesWireMockIT,ResilienciaConexionIT'
       integration_tests "$core,$extended" -Psistema
       # Solo esta clase: nunca levantar las demás omisiones de la suite.
       race=0
