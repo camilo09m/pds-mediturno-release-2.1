@@ -1,5 +1,8 @@
 name: Regresión seleccionada
 on:
+  push:
+    branches:
+      - e3-integracion-regresion
   pull_request:
   workflow_dispatch:
 
