@@ -3,6 +3,8 @@ on:
   workflow_call:
   workflow_dispatch:
   push:
+    branches:
+      - e3-integracion-regresion
     tags: ["v*", "release-*"]
 
 permissions:

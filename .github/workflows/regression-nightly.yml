@@ -1,5 +1,8 @@
 name: Regresión nocturna
 on:
+  push:
+    branches:
+      - e3-integracion-regresion
   schedule:
     - cron: "0 6 * * *" # UTC
   workflow_dispatch:
