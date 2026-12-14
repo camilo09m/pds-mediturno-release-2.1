@@ -1,6 +1,7 @@
 name: Integración E3 completa
 
 on:
+  workflow_call:
   push:
     branches:
       - e3-integracion-regresion
@@ -13,9 +14,14 @@ permissions:
 jobs:
   integracion:
     runs-on: ubuntu-22.04
-    timeout-minutes: 45
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Comprobar el candidato
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -27,6 +33,7 @@ jobs:
           -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.classpathScope=test
           -Dexec.args="install --with-deps chromium"
       - name: Ejecutar la capa
+        timeout-minutes: 8
         run: bash ci/regresion/integracion-e3.sh release
       - name: Mostrar duración de la ejecución
         if: always()
@@ -40,6 +47,7 @@ jobs:
           name: integracion-e3
           path: |
             qa-results/**
+            !qa-results/efimero.jar
             **/target/surefire-reports/**
             **/target/failsafe-reports/**
             **/target/site/jacoco/**

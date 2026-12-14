@@ -6,19 +6,27 @@ import java.time.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
-import org.testcontainers.containers.*;
-import org.testcontainers.junit.jupiter.*;
-import org.testcontainers.junit.jupiter.Container;
+import org.springframework.boot.test.context.TestConfiguration;
+import org.springframework.context.annotation.Bean;
+import org.springframework.test.annotation.DirtiesContext;
+import org.testcontainers.containers.PostgreSQLContainer;
 import cl.losandes.mediturno.pacientes.dominio.*;
 import cl.losandes.mediturno.pacientes.infraestructura.PadronService;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.dao.*;
 
 @SpringBootTest
-@Testcontainers
+@DirtiesContext(classMode = DirtiesContext.ClassMode.AFTER_CLASS)
 class PadronPostgresIT {
-    @Container @ServiceConnection
-    static PostgreSQLContainer<?> pg = new PostgreSQLContainer<>("postgres:16-alpine");
+    @TestConfiguration(proxyBeanMethods = false)
+    static class BaseDeDatos {
+        @Bean
+        @ServiceConnection
+        PostgreSQLContainer<?> postgres() {
+            return new PostgreSQLContainer<>("postgres:16-alpine");
+        }
+    }
+
     @Autowired PadronService padron;
     @Autowired JdbcTemplate sql;
 

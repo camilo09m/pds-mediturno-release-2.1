@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-layer=${1:?Uso: bash ejecutar-regresion.sh smoke|historica|pr|cuarentena|nightly|release}
-case "$layer" in smoke|historica|pr|cuarentena|nightly|release) ;; *) exit 64 ;; esac
+layer=${1:?Uso: bash ejecutar-regresion.sh smoke|historica|pr|cuarentena|nightly|release|release-funcional}
+case "$layer" in smoke|historica|pr|cuarentena|nightly|release|release-funcional) ;; *) exit 64 ;; esac
 scripts=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 results=${QA_RESULTS:-"$PWD/qa-results"}
 mkdir -p "$results"
@@ -86,13 +86,15 @@ integration_tests() {
 case "$layer" in
   smoke) smoke ;;
   pr|historica|cuarentena) system_tests "$layer" ;;
-  nightly|release)
-    docker info --format '{{.ServerVersion}}'
+  nightly|release|release-funcional)
+    if [[ "$layer" != release-funcional ]]; then docker info --format '{{.ServerVersion}}'; fi
     system_status=0
     system_tests completa || system_status=$?
     [[ -n ${base_url:-} ]] || exit "$system_status"
     run mvn -B -ntp -pl ms-tarificacion test -DfailIfNoTests=true
     verify_report positive ms-tarificacion/target/surefire-reports
+    # El workflow exige en paralelo integracion-e3.yml sobre el mismo SHA.
+    if [[ "$layer" == release-funcional ]]; then exit "$system_status"; fi
     core='PadronRespondeIT,TarificacionRespondeIT,ContextoLevantaIT,PostgresRespondeIT,RedisRespondeIT,KafkaRespondeIT,PostgresTestcontainersIT,ReservaPersistenciaIT,ValidadorPrevisionWireMockIT,RunnerCucumberSmokeIT,AccesibilidadAuditIT'
     if [[ "$layer" == nightly ]]; then
       integration_tests "$core" -Psistema -pl ms-pacientes,ms-tarificacion,ms-reservas

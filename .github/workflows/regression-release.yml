@@ -8,11 +8,18 @@ on:
 permissions:
   contents: read
 jobs:
-  release:
+  integracion:
+    uses: ./.github/workflows/integracion-e3.yml
+  funcional:
     runs-on: ubuntu-22.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Comprobar el candidato
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -23,8 +30,8 @@ jobs:
           mvn -B -ntp -pl ms-reservas org.codehaus.mojo:exec-maven-plugin:3.6.4:java
           -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.classpathScope=test
           -Dexec.args="install --with-deps chromium"
-      - name: Ejecutar la capa
-        run: bash ci/regresion/ejecutar-regresion.sh release
+      - name: Ejecutar los CP y unitarios complementarios
+        run: bash ci/regresion/ejecutar-regresion.sh release-funcional
       - name: Mostrar duración de la ejecución
         if: always()
         run: |
@@ -38,11 +45,19 @@ jobs:
           path: |
             qa-results/**
             **/target/surefire-reports/**
-            **/target/failsafe-reports/**
             **/target/site/jacoco/**
-            **/target/cucumber*.*
-            contratos/pacts/*.json
           if-no-files-found: error
           retention-days: 14
-      - name: Registrar el SHA que superó el gate (sin publicar)
+  release:
+    needs: [integracion, funcional]
+    if: always()
+    runs-on: ubuntu-22.04
+    timeout-minutes: 2
+    steps:
+      - name: Rechazar fallos, cancelaciones u omisiones
+        env:
+          INTEGRACION: ${{ needs.integracion.result }}
+          FUNCIONAL: ${{ needs.funcional.result }}
+        run: test "$INTEGRACION" = success && test "$FUNCIONAL" = success
+      - name: Registrar el SHA que superó ambos controles (sin publicar)
         run: echo "Candidato verificado $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
