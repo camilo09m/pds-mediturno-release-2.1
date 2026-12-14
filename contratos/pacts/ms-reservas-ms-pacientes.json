@@ -1,0 +1,212 @@
+{
+  "consumer": {
+    "name": "ms-reservas"
+  },
+  "interactions": [
+    {
+      "description": "una consulta por el padr\u00F3n completo",
+      "providerStates": [
+        {
+          "name": "existe el paciente 5.555.555-5"
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "path": "/api/pacientes"
+      },
+      "response": {
+        "body": [
+          {
+            "convenioEmpresa": false,
+            "fechaNacimiento": "2000-01-31",
+            "nombre": "Rosa Fuentes Aravena",
+            "prevision": "FONASA",
+            "rut": "5.555.555-5"
+          }
+        ],
+        "generators": {
+          "body": {
+            "$[*].fechaNacimiento": {
+              "format": "yyyy-MM-dd",
+              "type": "Date"
+            }
+          }
+        },
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "matchingRules": {
+          "body": {
+            "$": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 1
+                }
+              ]
+            },
+            "$[*].convenioEmpresa": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$[*].fechaNacimiento": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "format": "yyyy-MM-dd",
+                  "match": "date"
+                }
+              ]
+            },
+            "$[*].nombre": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$[*].prevision": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "regex",
+                  "regex": "FONASA|ISAPRE|PARTICULAR"
+                }
+              ]
+            },
+            "$[*].rut": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            }
+          }
+        },
+        "status": 200
+      }
+    },
+    {
+      "description": "una consulta por un paciente del padr\u00F3n",
+      "providerStates": [
+        {
+          "name": "existe el paciente 5.555.555-5"
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "path": "/api/pacientes/5.555.555-5"
+      },
+      "response": {
+        "body": {
+          "convenioEmpresa": false,
+          "fechaNacimiento": "2000-01-31",
+          "nombre": "Rosa Fuentes Aravena",
+          "prevision": "FONASA",
+          "rut": "5.555.555-5",
+          "tramoFonasa": "B"
+        },
+        "generators": {
+          "body": {
+            "$.fechaNacimiento": {
+              "format": "yyyy-MM-dd",
+              "type": "Date"
+            }
+          }
+        },
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "matchingRules": {
+          "body": {
+            "$.convenioEmpresa": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.fechaNacimiento": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "format": "yyyy-MM-dd",
+                  "match": "date"
+                }
+              ]
+            },
+            "$.nombre": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.prevision": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "regex",
+                  "regex": "FONASA|ISAPRE|PARTICULAR"
+                }
+              ]
+            },
+            "$.rut": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.tramoFonasa": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "regex",
+                  "regex": "A|B|C|D"
+                }
+              ]
+            }
+          }
+        },
+        "status": 200
+      }
+    },
+    {
+      "description": "una consulta por un RUT que no est\u00E1 en el padr\u00F3n",
+      "providerStates": [
+        {
+          "name": "no existe el paciente 99.999.999-9"
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "path": "/api/pacientes/99.999.999-9"
+      },
+      "response": {
+        "status": 404
+      }
+    }
+  ],
+  "metadata": {
+    "pact-jvm": {
+      "version": "4.6.14"
+    },
+    "pactSpecification": {
+      "version": "3.0.0"
+    }
+  },
+  "provider": {
+    "name": "ms-pacientes"
+  }
+}

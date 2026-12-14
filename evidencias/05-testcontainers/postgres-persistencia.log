@@ -1,0 +1,464 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cadel/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 42 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/src/test/java/cl/losandes/mediturno/reservas/integracion/BaseIntegracion.java: Some input files use or override a deprecated API.
+[INFO] /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/src/test/java/cl/losandes/mediturno/reservas/integracion/BaseIntegracion.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-reservas ---
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Dec 04, 2026 12:15:49 AM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 04, 2026 12:15:49 AM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 04, 2026 12:15:51 AM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 04, 2026 12:15:51 AM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.integracion.ReservaPersistenciaIT
+00:15:51.957 [ForkJoinPool-1-worker-1] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.losandes.mediturno.reservas.integracion.ReservaPersistenciaIT]: ReservaPersistenciaIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:15:52.093 [ForkJoinPool-1-worker-1] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+00:15:52.102 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+00:15:52.130 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.4
+00:15:53.381 [ForkJoinPool-1-worker-1] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with Environment variables, system properties and defaults. Resolved dockerHost=unix:///var/run/docker.sock
+00:15:53.384 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+00:15:53.414 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.5.3
+  API Version: 1.54
+  Operating System: Fedora Linux 42 (Workstation Edition)
+  Total Memory: 15669 MB
+00:15:53.532 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+00:15:53.905 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: 37b545fa337bc2aa0285d06c298dff3e000e232c9747d88a83c464112850dc6b
+00:15:54.367 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT0.83509667S
+00:15:54.377 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+00:15:54.377 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+00:15:54.378 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+00:15:54.379 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Creating container for image: postgres:16-alpine
+00:15:54.452 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Container postgres:16-alpine is starting: b00d35b105996619d4ae30955d6bc5e8ea2790dfa35fc074e88ba8ad6ead329d
+00:15:58.438 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Container postgres:16-alpine started in PT4.058609296S
+00:15:58.439 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Container is started (JDBC URL: jdbc:postgresql://localhost:32784/mediturno_reservas?loggerLevel=OFF)
+00:15:58.440 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseIntegracion -- Contenedor postgres:16-alpine iniciado en 6312 ms
+00:15:58.441 [ForkJoinPool-1-worker-1] INFO tc.redis:7-alpine -- Creating container for image: redis:7-alpine
+00:15:58.654 [ForkJoinPool-1-worker-1] INFO tc.redis:7-alpine -- Container redis:7-alpine is starting: 29561565e50b527e33ca21e764d5dcf81d70f30ec2ad3374e8f6e7baf0e6ff4d
+00:15:59.084 [ForkJoinPool-1-worker-1] INFO tc.redis:7-alpine -- Container redis:7-alpine started in PT0.643025153S
+00:15:59.084 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseIntegracion -- Contenedor redis:7-alpine iniciado en 643 ms
+00:15:59.085 [ForkJoinPool-1-worker-1] INFO tc.confluentinc/cp-kafka:7.7.0 -- Creating container for image: confluentinc/cp-kafka:7.7.0
+00:15:59.162 [ForkJoinPool-1-worker-1] INFO tc.confluentinc/cp-kafka:7.7.0 -- Container confluentinc/cp-kafka:7.7.0 is starting: 6b627b40dc9aa8f9eff8da10d46da564af586ba0f7e538ce4777f9bc69fd1800
+00:16:06.491 [ForkJoinPool-1-worker-1] INFO tc.confluentinc/cp-kafka:7.7.0 -- Container confluentinc/cp-kafka:7.7.0 started in PT7.405948504S
+00:16:06.491 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseIntegracion -- Contenedor confluentinc/cp-kafka:7.7.0 iniciado en 7407 ms
+00:16:06.804 [ForkJoinPool-1-worker-1] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.losandes.mediturno.reservas.MsReservasApplication for test class cl.losandes.mediturno.reservas.integracion.ReservaPersistenciaIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-04T00:16:07.876-03:00  WARN 25977 --- [ms-reservas] [Pool-1-worker-1] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/home/cadel/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+	jar:file:/home/cadel/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-04T00:16:07.905-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ReservaPersistenciaIT          : Starting ReservaPersistenciaIT using Java 21.0.11 with PID 25977 (started by cadel in /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas)
+2026-12-04T00:16:07.906-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ReservaPersistenciaIT          : The following 1 profile is active: "integracion"
+2026-12-04T00:16:11.796-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-04T00:16:11.800-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T00:16:12.060-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 246 ms. Found 2 JPA repository interfaces.
+2026-12-04T00:16:12.089-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-04T00:16:12.092-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-04T00:16:12.120-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface cl.losandes.mediturno.reservas.infraestructura.PacienteJpaRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-12-04T00:16:12.121-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface cl.losandes.mediturno.reservas.infraestructura.ReservaJpaRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-12-04T00:16:12.121-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+WARNING: A Java agent has been loaded dynamically (/home/cadel/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-04T00:16:17.490-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-04T00:16:17.536-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-04T00:16:17.537-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-12-04T00:16:17.700-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-04T00:16:17.702-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 9313 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-04T00:16:18.958-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-04T00:16:19.142-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-04T00:16:19.247-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-04T00:16:19.636-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T00:16:19.736-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-04T00:16:20.263-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@571da270
+2026-12-04T00:16:20.268-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-04T00:16:23.144-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T00:16:23.186-03:00  WARN 25977 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-12-04T00:16:23.186-03:00  WARN 25977 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "paciente" does not exist, skipping
+2026-12-04T00:16:23.188-03:00  WARN 25977 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-12-04T00:16:23.188-03:00  WARN 25977 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "reserva" does not exist, skipping
+2026-12-04T00:16:23.218-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T00:16:24.082-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T00:16:30.785-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoints beneath base path '/actuator'
+2026-12-04T00:16:31.344-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32787]
+	client.dns.lookup = use_all_dns_ips
+	client.id = ms-reservas-admin-0
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-04T00:16:31.582-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-04T00:16:31.583-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-04T00:16:31.584-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796354191579
+2026-12-04T00:16:33.104-03:00  INFO 25977 --- [ms-reservas] [eservas-admin-0] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for ms-reservas-admin-0 unregistered
+2026-12-04T00:16:33.111-03:00  INFO 25977 --- [ms-reservas] [eservas-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-04T00:16:33.111-03:00  INFO 25977 --- [ms-reservas] [eservas-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-04T00:16:33.111-03:00  INFO 25977 --- [ms-reservas] [eservas-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-04T00:16:33.147-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 43641 (http) with context path '/'
+2026-12-04T00:16:33.209-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [PLAINTEXT://localhost:32787]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-ms-reservas-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = ms-reservas
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-04T00:16:33.297-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-04T00:16:33.396-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-04T00:16:33.396-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-04T00:16:33.396-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796354193396
+2026-12-04T00:16:33.419-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Subscribed to topic(s): mediturno.pagos.confirmaciones
+2026-12-04T00:16:33.468-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ReservaPersistenciaIT          : Started ReservaPersistenciaIT in 26.367 seconds (process running for 44.643)
+2026-12-04T00:16:33.470-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Cluster ID: nmoceV4FTpC27Miq0yUetg
+2026-12-04T00:16:33.612-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Discovered group coordinator localhost:32787 (id: 2147483646 rack: null)
+2026-12-04T00:16:33.616-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] (Re-)joining group
+2026-12-04T00:16:33.670-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Request joining group due to: need to re-join with the given member-id: consumer-ms-reservas-1-7776c592-f887-45a0-9a39-6174136934b5
+2026-12-04T00:16:33.671-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] (Re-)joining group
+2026-12-04T00:16:33.704-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Successfully joined group with generation Generation{generationId=1, memberId='consumer-ms-reservas-1-7776c592-f887-45a0-9a39-6174136934b5', protocol='range'}
+2026-12-04T00:16:33.715-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Finished assignment for group at generation 1: {consumer-ms-reservas-1-7776c592-f887-45a0-9a39-6174136934b5=Assignment(partitions=[mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2])}
+2026-12-04T00:16:33.795-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Successfully synced group in generation Generation{generationId=1, memberId='consumer-ms-reservas-1-7776c592-f887-45a0-9a39-6174136934b5', protocol='range'}
+2026-12-04T00:16:33.796-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Notifying assignor about the new Assignment(partitions=[mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2])
+2026-12-04T00:16:33.799-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Adding newly assigned partitions: mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2
+2026-12-04T00:16:33.827-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Found no committed offset for partition mediturno.pagos.confirmaciones-0
+2026-12-04T00:16:33.828-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Found no committed offset for partition mediturno.pagos.confirmaciones-1
+2026-12-04T00:16:33.828-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Found no committed offset for partition mediturno.pagos.confirmaciones-2
+2026-12-04T00:16:33.849-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Resetting offset for partition mediturno.pagos.confirmaciones-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32787 (id: 1 rack: null)], epoch=0}}.
+2026-12-04T00:16:33.849-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Resetting offset for partition mediturno.pagos.confirmaciones-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32787 (id: 1 rack: null)], epoch=0}}.
+2026-12-04T00:16:33.850-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Resetting offset for partition mediturno.pagos.confirmaciones-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32787 (id: 1 rack: null)], epoch=0}}.
+2026-12-04T00:16:33.850-03:00  INFO 25977 --- [ms-reservas] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : ms-reservas: partitions assigned: [mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2]
+2026-12-04T00:16:34.619-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [PLAINTEXT://localhost:32787]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = ms-reservas-producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 15000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 5000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-04T00:16:34.621-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-04T00:16:34.639-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=ms-reservas-producer-1] Instantiated an idempotent producer.
+2026-12-04T00:16:34.670-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-04T00:16:34.670-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-04T00:16:34.670-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796354194670
+2026-12-04T00:16:34.685-03:00  INFO 25977 --- [ms-reservas] [rvas-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=ms-reservas-producer-1] Cluster ID: nmoceV4FTpC27Miq0yUetg
+2026-12-04T00:16:34.799-03:00  INFO 25977 --- [ms-reservas] [rvas-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=ms-reservas-producer-1] ProducerId set to 0 with epoch 0
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 43.39 s -- in cl.losandes.mediturno.reservas.integracion.ReservaPersistenciaIT
+[INFO] Running cl.losandes.mediturno.reservas.integracion.PostgresTestcontainersIT
+2026-12-04T00:16:35.068-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-2] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [cl.losandes.mediturno.reservas.integracion.PostgresTestcontainersIT]: PostgresTestcontainersIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T00:16:35.076-03:00  INFO 25977 --- [ms-reservas] [Pool-1-worker-2] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration cl.losandes.mediturno.reservas.MsReservasApplication for test class cl.losandes.mediturno.reservas.integracion.PostgresTestcontainersIT
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 s -- in cl.losandes.mediturno.reservas.integracion.PostgresTestcontainersIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-reservas ---
+[INFO] Loading execution data file /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-reservas' with 67 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-reservas ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  57.079 s
+[INFO] Finished at: 2026-12-04T00:16:38-03:00
+[INFO] ------------------------------------------------------------------------

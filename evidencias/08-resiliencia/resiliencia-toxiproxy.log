@@ -1,0 +1,181 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24791 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-snapshots (https://maven.java.net/content/repositories/snapshots): (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] Loaded 24779 auto-discovered prefixes for remote repository google-maven-central-copy (prefixes-google-maven-central-copy.txt)
+[INFO] Loaded 24791 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cris/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 49 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/src/test/java/cl/losandes/mediturno/reservas/integracion/BaseIntegracion.java: Some input files use or override a deprecated API.
+[INFO] /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/src/test/java/cl/losandes/mediturno/reservas/integracion/BaseIntegracion.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-reservas ---
+[INFO] Building jar: /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-reservas ---
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+dic 07, 2026 12:40:29 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 07, 2026 12:40:29 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 07, 2026 12:40:30 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.integracion.ResilienciaToxiproxyIT
+12:40:31.541 [ForkJoinPool-1-worker-1] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+12:40:31.547 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+12:40:31.553 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.4
+12:40:31.805 [ForkJoinPool-1-worker-1] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+12:40:32.018 [ForkJoinPool-1-worker-1] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+12:40:32.020 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+12:40:32.030 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.9.3
+  API Version: 1.56
+  Operating System: Artix Linux
+  Total Memory: 15758 MB
+12:40:32.099 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+12:40:32.255 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: 1caf11574addd31a062ad4ecf04fe22d84a7d398158dd3735188c035fedf18d3
+12:40:32.424 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT0.32524865S
+12:40:32.427 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+12:40:32.427 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+12:40:32.428 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+12:40:32.428 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/sshd:1.3.0 -- Creating container for image: testcontainers/sshd:1.3.0
+12:40:32.451 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/sshd:1.3.0 -- Container testcontainers/sshd:1.3.0 is starting: a1e7a3b0b4eb6b0fccc2ac7bb9e98a85e04f08d47a29bc002a27f62866b586e5
+12:40:32.593 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/sshd:1.3.0 -- Container testcontainers/sshd:1.3.0 started in PT0.164796684S
+12:40:32.698 [ForkJoinPool-1-worker-1] INFO tc.ghcr.io/shopify/toxiproxy:2.5.0 -- Creating container for image: ghcr.io/shopify/toxiproxy:2.5.0
+12:40:32.747 [ForkJoinPool-1-worker-1] INFO tc.ghcr.io/shopify/toxiproxy:2.5.0 -- Container ghcr.io/shopify/toxiproxy:2.5.0 is starting: fafdba79bd355fc8aa36d8defed0c0b84ab7a0990daeff0f855b72a31bfbbd82
+12:40:33.082 [ForkJoinPool-1-worker-1] INFO org.testcontainers.containers.wait.strategy.HttpWaitStrategy -- /serene_jepsen: Waiting for 60 seconds for URL: http://localhost:33029/version (where port 33029 maps to container port 8474)
+12:40:33.088 [ForkJoinPool-1-worker-1] INFO tc.ghcr.io/shopify/toxiproxy:2.5.0 -- Container ghcr.io/shopify/toxiproxy:2.5.0 started in PT0.389719453S
+12:40:33.126 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseToxiproxy -- Toxiproxy ghcr.io/shopify/toxiproxy:2.5.0 en localhost:33029; proxy validador -> host.testcontainers.internal:40897
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-07T12:40:33.472-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/home/cris/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+	jar:file:/home/cris/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-07T12:40:33.484-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaToxiproxyIT         : Starting ResilienciaToxiproxyIT using Java 21.0.13.0.3 with PID 9568 (started by cris in /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas)
+2026-12-07T12:40:33.484-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaToxiproxyIT         : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T12:40:34.347-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaToxiproxyIT         : Started ResilienciaToxiproxyIT in 1.194 seconds (process running for 5.024)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cris/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-07T12:40:35.096-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: timeout 0 (descarta datos, conexión abierta) | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"timeout":0},"name":"perdida","type":"timeout","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"timeout":0},"name":"perdida","type":"timeout","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:38.132-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Read timed out. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.132-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaToxiproxyIT         : Pérdida total (timeout 0): degradó en 3035 ms
+2026-12-07T12:40:38.269-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : proxy deshabilitado | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":false,"Logger":{},"toxics":[]} | toxics: []
+2026-12-07T12:40:38.271-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.289-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: reset_peer | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:38.342-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.432-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.521-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.615-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.710-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.798-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.889-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:38.936-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:39.027-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:39.118-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:39.126-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic quitado: corte | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[]} | toxics: []
+2026-12-07T12:40:44.266-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: latencia 3100 ms | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"latency":3100,"jitter":0},"name":"latencia","type":"latency","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"latency":3100,"jitter":0},"name":"latencia","type":"latency","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:47.270-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Read timed out. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.289-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: reset_peer | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:47.360-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.448-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.536-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.625-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.713-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.759-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.846-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.933-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:47.987-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.081-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.101-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: reset_peer | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:48.168-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.256-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.344-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.431-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.519-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.606-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.694-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.782-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.871-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.960-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.966-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic quitado: corte | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[]} | toxics: []
+2026-12-07T12:40:48.967-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.968-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.968-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:48.986-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: slicer 10 bytes, 5000 us | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"average_size":10,"size_variation":0,"delay":5000},"name":"fragmentos","type":"slicer","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"average_size":10,"size_variation":0,"delay":5000},"name":"fragmentos","type":"slicer","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:49.166-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaToxiproxyIT         : Fragmentación (10 bytes, 5 ms): respondió en 179 ms
+2026-12-07T12:40:49.181-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: limit_data 20 bytes | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"bytes":20},"name":"parcial","type":"limit_data","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"bytes":20},"name":"parcial","type":"limit_data","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:49.184-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaToxiproxyIT         : Pérdida parcial (limit_data 20): degradó en 2 ms
+2026-12-07T12:40:49.198-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.BaseToxiproxy        : toxic agregado: reset_peer | proxy: {"name":"validador","listen":"[::]:8666","upstream":"host.testcontainers.internal:40897","enabled":true,"Logger":{},"toxics":[{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]} | toxics: [{"attributes":{"timeout":0},"name":"corte","type":"reset_peer","stream":"downstream","toxicity":1}]
+2026-12-07T12:40:49.271-03:00  WARN 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:33030/prevision/11.111.111-1": Unexpected end of file from server. La reserva continúa sin verificación previsional.
+2026-12-07T12:40:49.272-03:00  INFO 9568 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaToxiproxyIT         : Corte de conexión (reset_peer): degradó en 73 ms
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.87 s -- in cl.losandes.mediturno.reservas.integracion.ResilienciaToxiproxyIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-reservas ---
+[INFO] Loading execution data file /home/cris/Workspace/26-2/PREG/PDS/wt-e3-resiliencia/ms-reservas/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-reservas' with 67 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-reservas ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  25.275 s
+[INFO] Finished at: 2026-12-07T12:40:50-03:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,318 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] ms-tarificacion                                                    [jar]
+[INFO] ms-pacientes                                                       [jar]
+[INFO] 
+[INFO] ---------------< cl.losandes.mediturno:ms-tarificacion >----------------
+[INFO] Building ms-tarificacion 2.1.0                                     [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-tarificacion ---
+[INFO] argLine set to -javaagent:/home/cadel/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-tarificacion ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-tarificacion ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-tarificacion ---
+[INFO] skip non existing resourceDirectory /home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-tarificacion ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 9 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-tarificacion ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-tarificacion ---
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-tarificacion ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion/target/ms-tarificacion-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion/target/ms-tarificacion-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-tarificacion ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion/target/ms-tarificacion-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion/target/ms-tarificacion-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-tarificacion ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.losandes.mediturno.tarificacion.contrato.TarificacionProveedorPactIT
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-05T20:12:06.787-03:00  INFO 39187 --- [ms-tarificacion] [           main] c.l.m.t.c.TarificacionProveedorPactIT    : Starting TarificacionProveedorPactIT using Java 21.0.11 with PID 39187 (started by cadel in /home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion)
+2026-12-05T20:12:06.794-03:00  INFO 39187 --- [ms-tarificacion] [           main] c.l.m.t.c.TarificacionProveedorPactIT    : The following 1 profile is active: "local"
+2026-12-05T20:12:10.879-03:00  INFO 39187 --- [ms-tarificacion] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-05T20:12:10.922-03:00  INFO 39187 --- [ms-tarificacion] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-05T20:12:10.923-03:00  INFO 39187 --- [ms-tarificacion] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-12-05T20:12:11.043-03:00  INFO 39187 --- [ms-tarificacion] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-05T20:12:11.045-03:00  INFO 39187 --- [ms-tarificacion] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3500 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-05T20:12:13.021-03:00  INFO 39187 --- [ms-tarificacion] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-05T20:12:13.443-03:00  INFO 39187 --- [ms-tarificacion] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 45199 (http) with context path '/'
+2026-12-05T20:12:13.468-03:00  INFO 39187 --- [ms-tarificacion] [           main] c.l.m.t.c.TarificacionProveedorPactIT    : Started TarificacionProveedorPactIT in 7.807 seconds (process running for 13.42)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cadel/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+
+Verifying a pact between ms-reservas and ms-tarificacion
+  [Using File ../contratos/pacts/ms-reservas-ms-tarificacion.json]
+  una solicitud de tarificación para un paciente FONASA B
+2026-12-05T20:12:15.971-03:00  WARN 39187 --- [ms-tarificacion] [       Thread-4] au.com.dius.pact.core.support.Metrics    : 
+            Please note: we are tracking events anonymously to gather important usage statistics like JVM version
+            and operating system. To disable tracking, set the 'pact_do_not_track' system property or environment
+            variable to 'true'.
+            
+2026-12-05T20:12:16.181-03:00  INFO 39187 --- [ms-tarificacion] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-05T20:12:16.182-03:00  INFO 39187 --- [ms-tarificacion] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-05T20:12:16.185-03:00  INFO 39187 --- [ms-tarificacion] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+    returns a response which
+      has status code 200 (OK)
+      has a matching body (OK)
+2026-12-05T20:12:16.678-03:00  WARN 39187 --- [ms-tarificacion] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Skipping publishing of verification results as it has been disabled (pact.verifier.publishResults is not 'true')
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.88 s -- in cl.losandes.mediturno.tarificacion.contrato.TarificacionProveedorPactIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-tarificacion ---
+[INFO] Loading execution data file /home/cadel/Escritorio/mediturno/entrega-3/ms-tarificacion/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-tarificacion' with 12 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-tarificacion ---
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-pacientes >-----------------
+[INFO] Building ms-pacientes 2.1.0                                        [2/2]
+[INFO]   from /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-pacientes ---
+[INFO] argLine set to -javaagent:/home/cadel/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-pacientes ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-pacientes ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-pacientes ---
+[INFO] skip non existing resourceDirectory /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-pacientes ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-pacientes ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-pacientes ---
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-pacientes ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/target/ms-pacientes-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/target/ms-pacientes-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-pacientes ---
+[INFO] Replacing main artifact /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/target/ms-pacientes-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/target/ms-pacientes-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-pacientes ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+20:12:22.381 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT]: PacientesProveedorPactIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:12:22.560 [main] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+20:12:22.570 [main] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+20:12:22.640 [main] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.4
+20:12:24.335 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with Environment variables, system properties and defaults. Resolved dockerHost=unix:///var/run/docker.sock
+20:12:24.340 [main] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+20:12:24.379 [main] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.5.3
+  API Version: 1.54
+  Operating System: Fedora Linux 42 (Workstation Edition)
+  Total Memory: 15669 MB
+20:12:24.587 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+20:12:24.950 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: e4246fc30220d8eab3f7641a1a72b2695fa879977a855e6db817555f067eec1d
+20:12:25.637 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT1.049805894S
+20:12:25.648 [main] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+20:12:25.648 [main] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+20:12:25.650 [main] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+20:12:25.975 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.losandes.mediturno.pacientes.MsPacientesApplication for test class cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT
+20:12:26.274 [main] INFO tc.postgres:16-alpine -- Creating container for image: postgres:16-alpine
+20:12:26.370 [main] INFO tc.postgres:16-alpine -- Container postgres:16-alpine is starting: e58be9f20b1426629108f30830adc6c87e4f63f9fc906b162a937cbb6ce469af
+20:12:32.889 [main] INFO tc.postgres:16-alpine -- Container postgres:16-alpine started in PT6.614491914S
+20:12:32.890 [main] INFO tc.postgres:16-alpine -- Container is started (JDBC URL: jdbc:postgresql://localhost:32769/mediturno_pacientes?loggerLevel=OFF)
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-05T20:12:35.944-03:00  INFO 39316 --- [ms-pacientes] [           main] c.l.m.p.c.PacientesProveedorPactIT       : Starting PacientesProveedorPactIT using Java 21.0.11 with PID 39316 (started by cadel in /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes)
+2026-12-05T20:12:35.946-03:00  INFO 39316 --- [ms-pacientes] [           main] c.l.m.p.c.PacientesProveedorPactIT       : The following 1 profile is active: "local"
+2026-12-05T20:12:38.824-03:00  INFO 39316 --- [ms-pacientes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-05T20:12:39.172-03:00  INFO 39316 --- [ms-pacientes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 324 ms. Found 1 JPA repository interface.
+2026-12-05T20:12:41.101-03:00  INFO 39316 --- [ms-pacientes] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-05T20:12:41.146-03:00  INFO 39316 --- [ms-pacientes] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-05T20:12:41.147-03:00  INFO 39316 --- [ms-pacientes] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-12-05T20:12:41.279-03:00  INFO 39316 --- [ms-pacientes] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-05T20:12:41.281-03:00  INFO 39316 --- [ms-pacientes] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4817 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-05T20:12:41.996-03:00  INFO 39316 --- [ms-pacientes] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-05T20:12:42.174-03:00  INFO 39316 --- [ms-pacientes] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-05T20:12:42.290-03:00  INFO 39316 --- [ms-pacientes] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-05T20:12:43.070-03:00  INFO 39316 --- [ms-pacientes] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-05T20:12:43.158-03:00  INFO 39316 --- [ms-pacientes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-05T20:12:43.646-03:00  INFO 39316 --- [ms-pacientes] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@539fb843
+2026-12-05T20:12:43.652-03:00  INFO 39316 --- [ms-pacientes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-05T20:12:46.013-03:00  INFO 39316 --- [ms-pacientes] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-05T20:12:46.056-03:00  WARN 39316 --- [ms-pacientes] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-12-05T20:12:46.056-03:00  WARN 39316 --- [ms-pacientes] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "paciente" does not exist, skipping
+2026-12-05T20:12:46.085-03:00  INFO 39316 --- [ms-pacientes] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-05T20:12:49.075-03:00  INFO 39316 --- [ms-pacientes] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-05T20:12:49.563-03:00  INFO 39316 --- [ms-pacientes] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 32775 (http) with context path '/'
+2026-12-05T20:12:49.597-03:00  INFO 39316 --- [ms-pacientes] [           main] c.l.m.p.c.PacientesProveedorPactIT       : Started PacientesProveedorPactIT in 14.522 seconds (process running for 29.42)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cadel/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-05T20:12:52.163-03:00  INFO 39316 --- [ms-pacientes] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'existe el paciente 5.555.555-5':SETUP
+
+Verifying a pact between ms-reservas and ms-pacientes
+  [Using File ../contratos/pacts/ms-reservas-ms-pacientes.json]
+  Given existe el paciente 5.555.555-5
+  una consulta por el padrón completo
+2026-12-05T20:12:52.750-03:00  WARN 39316 --- [ms-pacientes] [       Thread-4] au.com.dius.pact.core.support.Metrics    : 
+            Please note: we are tracking events anonymously to gather important usage statistics like JVM version
+            and operating system. To disable tracking, set the 'pact_do_not_track' system property or environment
+            variable to 'true'.
+            
+2026-12-05T20:12:53.068-03:00  INFO 39316 --- [ms-pacientes] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-05T20:12:53.069-03:00  INFO 39316 --- [ms-pacientes] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-05T20:12:53.072-03:00  INFO 39316 --- [ms-pacientes] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+    returns a response which
+      has status code 200 (OK)
+      has a matching body (OK)
+2026-12-05T20:12:53.540-03:00  WARN 39316 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-05T20:12:53.541-03:00  WARN 39316 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una consulta por un paciente del padrón
+2026-12-05T20:12:53.542-03:00  WARN 39316 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una consulta por un RUT que no está en el padrón
+2026-12-05T20:12:53.574-03:00  INFO 39316 --- [ms-pacientes] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'existe el paciente 5.555.555-5':SETUP
+
+Verifying a pact between ms-reservas and ms-pacientes
+  [Using File ../contratos/pacts/ms-reservas-ms-pacientes.json]
+  Given existe el paciente 5.555.555-5
+  una consulta por un paciente del padrón
+    returns a response which
+      has status code 200 (OK)
+      has a matching body (OK)
+2026-12-05T20:12:53.682-03:00  WARN 39316 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-05T20:12:53.683-03:00  WARN 39316 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una consulta por un RUT que no está en el padrón
+2026-12-05T20:12:53.696-03:00  INFO 39316 --- [ms-pacientes] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'no existe el paciente 9.999.999-9':SETUP
+2026-12-05T20:12:53.747-03:00  WARN 39316 --- [ms-pacientes] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Skipping publishing of verification results as it has been disabled (pact.verifier.publishResults is not 'true')
+[ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 32.62 s <<< FAILURE! -- in cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT
+[ERROR] cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT.verificarInteraccion(PactVerificationContext)[3] -- Time elapsed: 0.065 s <<< FAILURE!
+java.lang.AssertionError: 
+
+Expecting an empty Optional but was containing value: Paciente[rut=9.999.999-9, nombre=Ana Bustos Leiva, fechaNacimiento=1995-07-14, prevision=ISAPRE, tramoFonasa=null, convenioEmpresa=false]
+	at cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT.noExistePaciente(PacientesProveedorPactIT.java:67)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at au.com.dius.pact.provider.junit5.PactVerificationStateChangeExtension.invokeStateChangeMethods(PactVerificationStateChangeExtension.kt:117)
+	at au.com.dius.pact.provider.junit5.PactVerificationStateChangeExtension.beforeTestExecution(PactVerificationStateChangeExtension.kt:38)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+2026-12-05T20:12:55.731-03:00  INFO 39316 --- [ms-pacientes] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-05T20:12:55.755-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@539fb843 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.758-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@13473948 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.759-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@36898507 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.759-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@1d36a0c9 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.760-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@4278fbf (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.760-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2e807b0a (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.761-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@545b6260 (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.762-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@7c43b0ca (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.762-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@4421928a (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+2026-12-05T20:12:55.763-03:00  WARN 39316 --- [ms-pacientes] [ionShutdownHook] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@6954e92f (This connection has been closed.). Possibly consider using a shorter maxLifetime value.
+[ERROR] Surefire is going to kill self fork JVM. The exit has elapsed 30 seconds after System.exit(0).
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   PacientesProveedorPactIT.noExistePaciente:67 
+Expecting an empty Optional but was containing value: Paciente[rut=9.999.999-9, nombre=Ana Bustos Leiva, fechaNacimiento=1995-07-14, prevision=ISAPRE, tramoFonasa=null, convenioEmpresa=false]
+[INFO] 
+[ERROR] Tests run: 3, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-pacientes ---
+[INFO] Loading execution data file /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-pacientes' with 14 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-pacientes ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for ms-tarificacion 2.1.0:
+[INFO] 
+[INFO] ms-tarificacion .................................... SUCCESS [ 24.252 s]
+[INFO] ms-pacientes ....................................... FAILURE [01:06 min]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:31 min
+[INFO] Finished at: 2026-12-05T20:13:25-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-failsafe-plugin:3.2.5:verify (default) on project ms-pacientes: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/cadel/Escritorio/mediturno/entrega-3/ms-pacientes/target/failsafe-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :ms-pacientes

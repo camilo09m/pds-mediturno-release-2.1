@@ -1,0 +1,19 @@
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.849 s -- in cl.losandes.mediturno.reservas.contrato.PacientesPactTest
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.854 s -- in cl.losandes.mediturno.reservas.contrato.TarificacionPactTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+Verifying a pact between ms-reservas and ms-tarificacion
+      has status code 200 (OK)
+      has a matching body (OK)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.911 s -- in cl.losandes.mediturno.tarificacion.contrato.TarificacionProveedorPactIT
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+Verifying a pact between ms-reservas and ms-pacientes
+      has status code 200 (OK)
+      has a matching body (OK)
+Verifying a pact between ms-reservas and ms-pacientes
+      has status code 200 (OK)
+      has a matching body (OK)
+Verifying a pact between ms-reservas and ms-pacientes
+      has status code 404 (OK)
+      has a matching body (OK)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.56 s -- in cl.losandes.mediturno.pacientes.contrato.PacientesProveedorPactIT
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0

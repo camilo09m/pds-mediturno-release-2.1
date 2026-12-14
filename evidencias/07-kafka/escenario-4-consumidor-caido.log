@@ -1,0 +1,8 @@
+2026-12-07T12:43:19.349-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] consumidor detenido; offsets confirmados={0=3, 1=4, 2=0} finales={0=3, 1=4, 2=0}
+2026-12-07T12:43:19.422-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] 4 mensajes publicados con el consumidor caído; offsets confirmados={0=3, 1=4, 2=0} finales={0=3, 1=7, 2=1}
+2026-12-07T12:43:19.433-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] contenedores reiniciados: [true]
+2026-12-07T12:43:20.023-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] consumidor de vuelta; offsets confirmados={0=3, 1=7, 2=1} finales={0=3, 1=7, 2=1}
+2026-12-07T12:43:21.384-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] reserva 3 CONFIRMADA; eventos CONFIRMADA=1
+2026-12-07T12:43:22.748-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] reserva 4 CONFIRMADA; eventos CONFIRMADA=1
+2026-12-07T12:43:24.107-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] reserva 5 CONFIRMADA; eventos CONFIRMADA=1
+2026-12-07T12:43:25.456-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-4] reserva 6 CONFIRMADA; eventos CONFIRMADA=1

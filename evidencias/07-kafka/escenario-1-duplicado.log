@@ -1,0 +1,2 @@
+2026-12-07T12:43:08.665-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-1] reserva 1 en estado BORRADOR; se publica 2 veces la confirmación 216525ec-91e2-4ad1-a5bc-98481b280efa
+2026-12-07T12:43:10.752-03:00  INFO 18189 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaFallasIT        : [escenario-1] estado=CONFIRMADA marca en Redis=true eventos CONFIRMADA=1

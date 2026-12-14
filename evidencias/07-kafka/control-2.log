@@ -1,0 +1,2009 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24791 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-snapshots (https://maven.java.net/content/repositories/snapshots): (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] Loaded 24779 auto-discovered prefixes for remote repository google-maven-central-copy (prefixes-google-maven-central-copy.txt)
+[INFO] Loaded 24791 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cris/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-reservas ---
+[INFO] Building jar: /home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas/target/ms-reservas-2.1.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-reservas ---
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+dic 07, 2026 12:15:06 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 07, 2026 12:15:06 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 07, 2026 12:15:06 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.integracion.KafkaControlIT
+12:15:07.392 [ForkJoinPool-1-worker-1] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.losandes.mediturno.reservas.integracion.KafkaControlIT]: KafkaControlIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:15:07.485 [ForkJoinPool-1-worker-1] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+12:15:07.491 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+12:15:07.506 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.4
+12:15:07.943 [ForkJoinPool-1-worker-1] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+12:15:08.298 [ForkJoinPool-1-worker-1] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+12:15:08.300 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+12:15:08.317 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.9.3
+  API Version: 1.56
+  Operating System: Artix Linux
+  Total Memory: 15758 MB
+12:15:08.413 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+12:15:08.631 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: e036d526bc9880c065b8e5241a6d7f10693717890438fb677e75d914cf7a1515
+12:15:08.851 [ForkJoinPool-1-worker-1] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT0.437940218S
+12:15:08.855 [ForkJoinPool-1-worker-1] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+12:15:08.855 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+12:15:08.856 [ForkJoinPool-1-worker-1] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+12:15:08.857 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Creating container for image: postgres:16-alpine
+12:15:08.886 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Container postgres:16-alpine is starting: bdd5a58605bd0e4f3093deb7fa1153694c8df5f4905869b4b00241aff04892c3
+12:15:10.972 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Container postgres:16-alpine started in PT2.115814907S
+12:15:10.973 [ForkJoinPool-1-worker-1] INFO tc.postgres:16-alpine -- Container is started (JDBC URL: jdbc:postgresql://localhost:32854/mediturno_reservas?loggerLevel=OFF)
+12:15:10.973 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseIntegracion -- Contenedor postgres:16-alpine iniciado en 3468 ms
+12:15:10.974 [ForkJoinPool-1-worker-1] INFO tc.redis:7-alpine -- Creating container for image: redis:7-alpine
+12:15:11.004 [ForkJoinPool-1-worker-1] INFO tc.redis:7-alpine -- Container redis:7-alpine is starting: 57fb7a057a0b7f785d7e1f2826c3f8386c793da669633a7deffdf365574c4f4a
+12:15:11.151 [ForkJoinPool-1-worker-1] INFO tc.redis:7-alpine -- Container redis:7-alpine started in PT0.176873996S
+12:15:11.151 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseIntegracion -- Contenedor redis:7-alpine iniciado en 177 ms
+12:15:11.151 [ForkJoinPool-1-worker-1] INFO tc.confluentinc/cp-kafka:7.7.0 -- Creating container for image: confluentinc/cp-kafka:7.7.0
+12:15:11.181 [ForkJoinPool-1-worker-1] INFO tc.confluentinc/cp-kafka:7.7.0 -- Container confluentinc/cp-kafka:7.7.0 is starting: e17a7c4d6c015c1c245b240b7a7621adf23630ba0be7b3ea2e28bc1ab0269a2e
+12:15:14.066 [ForkJoinPool-1-worker-1] INFO tc.confluentinc/cp-kafka:7.7.0 -- Container confluentinc/cp-kafka:7.7.0 started in PT2.914934974S
+12:15:14.066 [ForkJoinPool-1-worker-1] INFO cl.losandes.mediturno.reservas.integracion.BaseIntegracion -- Contenedor confluentinc/cp-kafka:7.7.0 iniciado en 2915 ms
+12:15:14.218 [ForkJoinPool-1-worker-1] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.losandes.mediturno.reservas.MsReservasApplication for test class cl.losandes.mediturno.reservas.integracion.KafkaControlIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-07T12:15:14.726-03:00  WARN 9704 --- [ms-reservas] [Pool-1-worker-1] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/home/cris/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+	jar:file:/home/cris/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-07T12:15:14.739-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : Starting KafkaControlIT using Java 21.0.13.0.3 with PID 9704 (started by cris in /home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas)
+2026-12-07T12:15:14.740-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : The following 1 profile is active: "integracion"
+2026-12-07T12:15:16.358-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-07T12:15:16.360-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T12:15:16.476-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 110 ms. Found 2 JPA repository interfaces.
+2026-12-07T12:15:16.489-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-07T12:15:16.490-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-07T12:15:16.501-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface cl.losandes.mediturno.reservas.infraestructura.PacienteJpaRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-12-07T12:15:16.502-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface cl.losandes.mediturno.reservas.infraestructura.ReservaJpaRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-12-07T12:15:16.502-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 0 Redis repository interfaces.
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cris/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-07T12:15:18.539-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-07T12:15:18.557-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T12:15:18.558-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-12-07T12:15:18.625-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-07T12:15:18.626-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3689 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-07T12:15:19.132-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07T12:15:19.191-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-07T12:15:19.227-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-07T12:15:19.351-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T12:15:19.386-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T12:15:19.585-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@56596c2e
+2026-12-07T12:15:19.587-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T12:15:20.756-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T12:15:20.775-03:00  WARN 9704 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-12-07T12:15:20.775-03:00  WARN 9704 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "paciente" does not exist, skipping
+2026-12-07T12:15:20.776-03:00  WARN 9704 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-12-07T12:15:20.776-03:00  WARN 9704 --- [ms-reservas] [Pool-1-worker-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "reserva" does not exist, skipping
+2026-12-07T12:15:20.791-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T12:15:21.139-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T12:15:23.617-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 4 endpoints beneath base path '/actuator'
+2026-12-07T12:15:23.828-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = ms-reservas-admin-0
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:23.926-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:23.926-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:23.926-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656523925
+2026-12-07T12:15:24.567-03:00  INFO 9704 --- [ms-reservas] [eservas-admin-0] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for ms-reservas-admin-0 unregistered
+2026-12-07T12:15:24.571-03:00  INFO 9704 --- [ms-reservas] [eservas-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:24.572-03:00  INFO 9704 --- [ms-reservas] [eservas-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:24.572-03:00  INFO 9704 --- [ms-reservas] [eservas-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:24.587-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 44225 (http) with context path '/'
+2026-12-07T12:15:24.612-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-ms-reservas-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = ms-reservas
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-07T12:15:24.646-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-07T12:15:24.686-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:24.686-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:24.686-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656524686
+2026-12-07T12:15:24.694-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Subscribed to topic(s): mediturno.pagos.confirmaciones
+2026-12-07T12:15:24.711-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Cluster ID: rufFww1ZROeMUjrbqIh_Xw
+2026-12-07T12:15:24.711-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : Started KafkaControlIT in 10.322 seconds (process running for 19.196)
+2026-12-07T12:15:24.786-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] imagen=confluentinc/cp-kafka:7.7.0 servidores=PLAINTEXT://localhost:32857
+2026-12-07T12:15:24.787-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:24.789-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:24.789-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:24.789-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656524789
+2026-12-07T12:15:24.799-03:00  INFO 9704 --- [ms-reservas] [| adminclient-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-1 unregistered
+2026-12-07T12:15:24.801-03:00  INFO 9704 --- [ms-reservas] [| adminclient-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:24.801-03:00  INFO 9704 --- [ms-reservas] [| adminclient-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:24.801-03:00  INFO 9704 --- [ms-reservas] [| adminclient-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:24.801-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] topic=mediturno.reservas.eventos particiones=3 replicas=1
+2026-12-07T12:15:24.824-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Discovered group coordinator localhost:32857 (id: 2147483646 rack: null)
+2026-12-07T12:15:24.826-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] (Re-)joining group
+2026-12-07T12:15:24.847-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Request joining group due to: need to re-join with the given member-id: consumer-ms-reservas-1-8126a95a-28f7-490a-a810-82b431f1ecdf
+2026-12-07T12:15:24.848-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] (Re-)joining group
+2026-12-07T12:15:24.859-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Successfully joined group with generation Generation{generationId=1, memberId='consumer-ms-reservas-1-8126a95a-28f7-490a-a810-82b431f1ecdf', protocol='range'}
+2026-12-07T12:15:24.863-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Finished assignment for group at generation 1: {consumer-ms-reservas-1-8126a95a-28f7-490a-a810-82b431f1ecdf=Assignment(partitions=[mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2])}
+2026-12-07T12:15:24.879-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:24.881-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:24.881-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:24.881-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656524881
+2026-12-07T12:15:24.891-03:00  INFO 9704 --- [ms-reservas] [| adminclient-2] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-2 unregistered
+2026-12-07T12:15:24.892-03:00  INFO 9704 --- [ms-reservas] [| adminclient-2] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:24.893-03:00  INFO 9704 --- [ms-reservas] [| adminclient-2] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:24.893-03:00  INFO 9704 --- [ms-reservas] [| adminclient-2] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:24.893-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] topic=mediturno.reservas.eventos.dlq particiones=3 replicas=1
+2026-12-07T12:15:24.893-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:24.895-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:24.895-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:24.895-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656524895
+2026-12-07T12:15:24.901-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Successfully synced group in generation Generation{generationId=1, memberId='consumer-ms-reservas-1-8126a95a-28f7-490a-a810-82b431f1ecdf', protocol='range'}
+2026-12-07T12:15:24.902-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Notifying assignor about the new Assignment(partitions=[mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2])
+2026-12-07T12:15:24.902-03:00  INFO 9704 --- [ms-reservas] [| adminclient-3] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-3 unregistered
+2026-12-07T12:15:24.903-03:00  INFO 9704 --- [ms-reservas] [| adminclient-3] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:24.903-03:00  INFO 9704 --- [ms-reservas] [| adminclient-3] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:24.904-03:00  INFO 9704 --- [ms-reservas] [| adminclient-3] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:24.904-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] topic=mediturno.notificaciones.solicitudes particiones=3 replicas=1
+2026-12-07T12:15:24.904-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:24.905-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Adding newly assigned partitions: mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2
+2026-12-07T12:15:24.905-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:24.905-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:24.905-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656524905
+2026-12-07T12:15:24.912-03:00  INFO 9704 --- [ms-reservas] [| adminclient-4] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-4 unregistered
+2026-12-07T12:15:24.913-03:00  INFO 9704 --- [ms-reservas] [| adminclient-4] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:24.913-03:00  INFO 9704 --- [ms-reservas] [| adminclient-4] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:24.914-03:00  INFO 9704 --- [ms-reservas] [| adminclient-4] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:24.914-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] topic=mediturno.notificaciones.solicitudes.dlq particiones=3 replicas=1
+2026-12-07T12:15:24.914-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:24.916-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:24.916-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:24.916-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656524916
+2026-12-07T12:15:24.916-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Found no committed offset for partition mediturno.pagos.confirmaciones-0
+2026-12-07T12:15:24.917-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Found no committed offset for partition mediturno.pagos.confirmaciones-1
+2026-12-07T12:15:24.917-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Found no committed offset for partition mediturno.pagos.confirmaciones-2
+2026-12-07T12:15:24.924-03:00  INFO 9704 --- [ms-reservas] [| adminclient-5] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-5 unregistered
+2026-12-07T12:15:24.926-03:00  INFO 9704 --- [ms-reservas] [| adminclient-5] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:24.926-03:00  INFO 9704 --- [ms-reservas] [| adminclient-5] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:24.926-03:00  INFO 9704 --- [ms-reservas] [| adminclient-5] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:24.926-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] topic=mediturno.pagos.confirmaciones particiones=3 replicas=1
+2026-12-07T12:15:24.927-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:24.929-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:24.929-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:24.930-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656524929
+2026-12-07T12:15:24.932-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Resetting offset for partition mediturno.pagos.confirmaciones-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32857 (id: 1 rack: null)], epoch=0}}.
+2026-12-07T12:15:24.932-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Resetting offset for partition mediturno.pagos.confirmaciones-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32857 (id: 1 rack: null)], epoch=0}}.
+2026-12-07T12:15:24.932-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-ms-reservas-1, groupId=ms-reservas] Resetting offset for partition mediturno.pagos.confirmaciones-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32857 (id: 1 rack: null)], epoch=0}}.
+2026-12-07T12:15:24.933-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : ms-reservas: partitions assigned: [mediturno.pagos.confirmaciones-0, mediturno.pagos.confirmaciones-1, mediturno.pagos.confirmaciones-2]
+2026-12-07T12:15:24.938-03:00  INFO 9704 --- [ms-reservas] [| adminclient-6] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-6 unregistered
+2026-12-07T12:15:24.939-03:00  INFO 9704 --- [ms-reservas] [| adminclient-6] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:24.939-03:00  INFO 9704 --- [ms-reservas] [| adminclient-6] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:24.939-03:00  INFO 9704 --- [ms-reservas] [| adminclient-6] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:24.939-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] topic=mediturno.pagos.confirmaciones.dlq particiones=3 replicas=1
+2026-12-07T12:15:24.965-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,357] INFO Created log for partition mediturno.reservas.eventos-1 in /var/lib/kafka/data/mediturno.reservas.eventos-1 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,371] INFO Created log for partition mediturno.reservas.eventos-2 in /var/lib/kafka/data/mediturno.reservas.eventos-2 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,379] INFO Created log for partition mediturno.reservas.eventos-0 in /var/lib/kafka/data/mediturno.reservas.eventos-0 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,406] INFO Created log for partition mediturno.pagos.confirmaciones.dlq-0 in /var/lib/kafka/data/mediturno.pagos.confirmaciones.dlq-0 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,418] INFO Created log for partition mediturno.pagos.confirmaciones.dlq-1 in /var/lib/kafka/data/mediturno.pagos.confirmaciones.dlq-1 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,428] INFO Created log for partition mediturno.pagos.confirmaciones.dlq-2 in /var/lib/kafka/data/mediturno.pagos.confirmaciones.dlq-2 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,439] INFO Created log for partition mediturno.pagos.confirmaciones-2 in /var/lib/kafka/data/mediturno.pagos.confirmaciones-2 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,449] INFO Created log for partition mediturno.pagos.confirmaciones-1 in /var/lib/kafka/data/mediturno.pagos.confirmaciones-1 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,458] INFO Created log for partition mediturno.pagos.confirmaciones-0 in /var/lib/kafka/data/mediturno.pagos.confirmaciones-0 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,473] INFO Created log for partition mediturno.reservas.eventos.dlq-2 in /var/lib/kafka/data/mediturno.reservas.eventos.dlq-2 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.966-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,482] INFO Created log for partition mediturno.reservas.eventos.dlq-0 in /var/lib/kafka/data/mediturno.reservas.eventos.dlq-0 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.967-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,490] INFO Created log for partition mediturno.reservas.eventos.dlq-1 in /var/lib/kafka/data/mediturno.reservas.eventos.dlq-1 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.967-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,504] INFO Created log for partition mediturno.notificaciones.solicitudes.dlq-0 in /var/lib/kafka/data/mediturno.notificaciones.solicitudes.dlq-0 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.967-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,513] INFO Created log for partition mediturno.notificaciones.solicitudes.dlq-2 in /var/lib/kafka/data/mediturno.notificaciones.solicitudes.dlq-2 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.967-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,521] INFO Created log for partition mediturno.notificaciones.solicitudes.dlq-1 in /var/lib/kafka/data/mediturno.notificaciones.solicitudes.dlq-1 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.967-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,533] INFO Created log for partition mediturno.notificaciones.solicitudes-2 in /var/lib/kafka/data/mediturno.notificaciones.solicitudes-2 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.967-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,541] INFO Created log for partition mediturno.notificaciones.solicitudes-0 in /var/lib/kafka/data/mediturno.notificaciones.solicitudes-0 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:24.967-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [broker] [2026-12-07 15:15:24,549] INFO Created log for partition mediturno.notificaciones.solicitudes-1 in /var/lib/kafka/data/mediturno.notificaciones.solicitudes-1 with properties {} (kafka.log.LogManager)
+2026-12-07T12:15:25.282-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = ms-reservas-producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 15000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 5000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-07T12:15:25.283-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-07T12:15:25.289-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=ms-reservas-producer-1] Instantiated an idempotent producer.
+2026-12-07T12:15:25.300-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:25.300-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:25.300-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656525299
+2026-12-07T12:15:25.304-03:00  INFO 9704 --- [ms-reservas] [rvas-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=ms-reservas-producer-1] Cluster ID: rufFww1ZROeMUjrbqIh_Xw
+2026-12-07T12:15:25.413-03:00  INFO 9704 --- [ms-reservas] [rvas-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=ms-reservas-producer-1] ProducerId set to 0 with epoch 0
+2026-12-07T12:15:25.434-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-07T12:15:25.435-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-07T12:15:25.436-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
+2026-12-07T12:15:25.439-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:25.439-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:25.439-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656525439
+2026-12-07T12:15:25.443-03:00  INFO 9704 --- [ms-reservas] [ad | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: rufFww1ZROeMUjrbqIh_Xw
+2026-12-07T12:15:25.443-03:00  INFO 9704 --- [ms-reservas] [ad | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 1 with epoch 0
+2026-12-07T12:15:25.451-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+2026-12-07T12:15:25.455-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:25.456-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:25.456-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-07T12:15:25.456-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:25.456-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for producer-1 unregistered
+2026-12-07T12:15:25.456-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] publicado mediturno.pagos.confirmaciones-0@0 confirmacionId=25625bce-d707-4786-a39c-a64811727d91 reserva=1
+2026-12-07T12:15:25.719-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:25.720-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:25.720-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:25.720-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656525720
+2026-12-07T12:15:25.733-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:25.735-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:25.735-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:25.735-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656525735
+2026-12-07T12:15:25.741-03:00  INFO 9704 --- [ms-reservas] [| adminclient-8] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-8 unregistered
+2026-12-07T12:15:25.742-03:00  INFO 9704 --- [ms-reservas] [| adminclient-8] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:25.742-03:00  INFO 9704 --- [ms-reservas] [| adminclient-8] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:25.742-03:00  INFO 9704 --- [ms-reservas] [| adminclient-8] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:25.743-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:25.744-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:25.744-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:25.744-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656525744
+2026-12-07T12:15:25.749-03:00  INFO 9704 --- [ms-reservas] [| adminclient-9] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-9 unregistered
+2026-12-07T12:15:25.750-03:00  INFO 9704 --- [ms-reservas] [| adminclient-9] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:25.750-03:00  INFO 9704 --- [ms-reservas] [| adminclient-9] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:25.750-03:00  INFO 9704 --- [ms-reservas] [| adminclient-9] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:25.751-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:25.752-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:25.752-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:25.752-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656525752
+2026-12-07T12:15:25.757-03:00  INFO 9704 --- [ms-reservas] [ adminclient-10] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-10 unregistered
+2026-12-07T12:15:25.758-03:00  INFO 9704 --- [ms-reservas] [ adminclient-10] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:25.758-03:00  INFO 9704 --- [ms-reservas] [ adminclient-10] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:25.758-03:00  INFO 9704 --- [ms-reservas] [ adminclient-10] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:25.759-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:25.760-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:25.760-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:25.760-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656525760
+2026-12-07T12:15:25.765-03:00  INFO 9704 --- [ms-reservas] [ adminclient-11] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-11 unregistered
+2026-12-07T12:15:25.766-03:00  INFO 9704 --- [ms-reservas] [ adminclient-11] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:25.766-03:00  INFO 9704 --- [ms-reservas] [ adminclient-11] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:25.766-03:00  INFO 9704 --- [ms-reservas] [ adminclient-11] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:25.766-03:00  INFO 9704 --- [ms-reservas] [| adminclient-7] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-7 unregistered
+2026-12-07T12:15:25.767-03:00  INFO 9704 --- [ms-reservas] [| adminclient-7] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:25.767-03:00  INFO 9704 --- [ms-reservas] [| adminclient-7] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:25.767-03:00  INFO 9704 --- [ms-reservas] [| adminclient-7] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:25.781-03:00  INFO 9704 --- [ms-reservas] [ntainer#0-0-C-1] c.l.m.r.i.m.ConsumidorConfirmacionesPago : Reserva 1 confirmada por el pago MT-000001.
+2026-12-07T12:15:26.021-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:26.024-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:26.024-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:26.024-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656526024
+2026-12-07T12:15:26.041-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:26.044-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:26.044-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:26.044-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656526044
+2026-12-07T12:15:26.057-03:00  INFO 9704 --- [ms-reservas] [ adminclient-13] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-13 unregistered
+2026-12-07T12:15:26.058-03:00  INFO 9704 --- [ms-reservas] [ adminclient-13] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:26.058-03:00  INFO 9704 --- [ms-reservas] [ adminclient-13] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:26.059-03:00  INFO 9704 --- [ms-reservas] [ adminclient-13] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:26.059-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:26.061-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:26.061-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:26.061-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656526061
+2026-12-07T12:15:26.066-03:00  INFO 9704 --- [ms-reservas] [ adminclient-14] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-14 unregistered
+2026-12-07T12:15:26.067-03:00  INFO 9704 --- [ms-reservas] [ adminclient-14] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:26.067-03:00  INFO 9704 --- [ms-reservas] [ adminclient-14] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:26.067-03:00  INFO 9704 --- [ms-reservas] [ adminclient-14] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:26.067-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:26.068-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:26.068-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:26.068-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656526068
+2026-12-07T12:15:26.074-03:00  INFO 9704 --- [ms-reservas] [ adminclient-15] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-15 unregistered
+2026-12-07T12:15:26.075-03:00  INFO 9704 --- [ms-reservas] [ adminclient-15] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:26.075-03:00  INFO 9704 --- [ms-reservas] [ adminclient-15] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:26.075-03:00  INFO 9704 --- [ms-reservas] [ adminclient-15] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:26.075-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-07T12:15:26.076-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:26.076-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:26.076-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656526076
+2026-12-07T12:15:26.081-03:00  INFO 9704 --- [ms-reservas] [ adminclient-16] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-16 unregistered
+2026-12-07T12:15:26.082-03:00  INFO 9704 --- [ms-reservas] [ adminclient-16] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:26.082-03:00  INFO 9704 --- [ms-reservas] [ adminclient-16] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:26.082-03:00  INFO 9704 --- [ms-reservas] [ adminclient-16] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:26.082-03:00  INFO 9704 --- [ms-reservas] [ adminclient-12] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for adminclient-12 unregistered
+2026-12-07T12:15:26.083-03:00  INFO 9704 --- [ms-reservas] [ adminclient-12] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:26.083-03:00  INFO 9704 --- [ms-reservas] [ adminclient-12] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:26.083-03:00  INFO 9704 --- [ms-reservas] [ adminclient-12] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:26.390-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = latest
+	bootstrap.servers = [PLAINTEXT://localhost:32857]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-07T12:15:26.391-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-07T12:15:26.395-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.7.1
+2026-12-07T12:15:26.395-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: e2494e6ffb89f828
+2026-12-07T12:15:26.395-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796656526395
+2026-12-07T12:15:26.398-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Cluster ID: rufFww1ZROeMUjrbqIh_Xw
+2026-12-07T12:15:26.399-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Assigned to partition(s): mediturno.reservas.eventos-0, mediturno.reservas.eventos-2, mediturno.reservas.eventos-1
+2026-12-07T12:15:26.400-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Seeking to earliest offset of partition mediturno.reservas.eventos-0
+2026-12-07T12:15:26.400-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Seeking to earliest offset of partition mediturno.reservas.eventos-2
+2026-12-07T12:15:26.400-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Seeking to earliest offset of partition mediturno.reservas.eventos-1
+2026-12-07T12:15:26.408-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Resetting offset for partition mediturno.reservas.eventos-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32857 (id: 1 rack: null)], epoch=0}}.
+2026-12-07T12:15:26.408-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Resetting offset for partition mediturno.reservas.eventos-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32857 (id: 1 rack: null)], epoch=0}}.
+2026-12-07T12:15:26.409-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Resetting offset for partition mediturno.reservas.eventos-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32857 (id: 1 rack: null)], epoch=0}}.
+2026-12-07T12:15:26.415-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-07T12:15:26.415-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2, groupId=lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05] Request joining group due to: consumer pro-actively leaving the group
+2026-12-07T12:15:26.923-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-07T12:15:26.924-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-07T12:15:26.924-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-07T12:15:26.924-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-07T12:15:26.931-03:00  INFO 9704 --- [ms-reservas] [aitility-thread] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-lectura-prueba-233b0c0f-8600-4108-80a4-0b9c401a8b05-2 unregistered
+2026-12-07T12:15:26.938-03:00  INFO 9704 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.integracion.KafkaControlIT       : [kafka-control] reserva 1 CONFIRMADA; evento {"eventoId":"85ee62f0-7c62-4ec0-813b-88e7ecaddada","version":1,"tipo":"CONFIRMADA","idReserva":1,"rutPaciente":"50.000.000-0","especialidad":"MEDICINA_GENERAL","fechaHoraAtencion":"2026-12-22T08:00:00","estado":"CONFIRMADA","copago":2500,"multa":0,"ocurridoEn":"2026-12-07T12:15:25.774796374"}
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.74 s -- in cl.losandes.mediturno.reservas.integracion.KafkaControlIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-reservas ---
+[INFO] Loading execution data file /home/cris/Workspace/26-2/PREG/PDS/wt-e3-kafka/ms-reservas/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-reservas' with 67 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-reservas ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  26.372 s
+[INFO] Finished at: 2026-12-07T12:15:27-03:00
+[INFO] ------------------------------------------------------------------------

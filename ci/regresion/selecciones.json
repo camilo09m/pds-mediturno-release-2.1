@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "catalogo": 55,
+  "capas": {
+    "historica": {"casos": 25, "invocaciones": 34, "omitidos": ["CP-11"]},
+    "pr": {"casos": 30, "invocaciones": 39, "omitidos": ["CP-11"]},
+    "smoke": {"casos": 8, "invocaciones": 8, "omitidos": []},
+    "completa": {"casos": 53, "invocaciones": 78, "omitidos": ["CP-11","CP-13","CP-25","CP-41","CP-49"]},
+    "cuarentena": {"casos": 1, "invocaciones": 1, "omitidos": []}
+  },
+  "cuarentena": {
+    "CP-27": {"ticket": "#32", "responsable": "xhandlr", "hasta": "2026-12-21",
+              "alternativas": ["CP-51","CP-52","CP-54","CP-55"]}
+  }
+}

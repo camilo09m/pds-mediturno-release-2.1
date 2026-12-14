@@ -1,0 +1,651 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24837 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-snapshots (https://maven.java.net/content/repositories/snapshots): (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[INFO] Loaded 24812 auto-discovered prefixes for remote repository google-maven-central-copy (prefixes-google-maven-central-copy.txt)
+[INFO] Loaded 24837 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cris/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ms-reservas ---
+[INFO] Building jar: /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (repackage) @ ms-reservas ---
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.3.4:repackage (default) @ ms-reservas ---
+[INFO] Replacing main artifact /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/ms-reservas-2.1.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.2.5:integration-test (default) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+dic 10, 2026 9:08:20 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 10, 2026 9:08:20 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+dic 10, 2026 9:08:21 P. M. org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+ADVERTENCIA: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-10T21:08:23.517-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/home/cris/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+	jar:file:/home/cris/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-10T21:08:23.536-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : Starting ResilienciaClientesWireMockIT using Java 21.0.13.0.3 with PID 32223 (started by cris in /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas)
+2026-12-10T21:08:23.538-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : No active profile set, falling back to 1 default profile: "default"
+2026-12-10T21:08:24.646-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : Started ResilienciaClientesWireMockIT in 1.524 seconds (process running for 4.193)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cris/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-10T21:08:25.694-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:25.907-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:25.912-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:25.916-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:25.919-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:25.922-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:25.926-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:25.929-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:25.930-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 7 llamadas 503 -> fallidas=7, almacenadas=7, peticiones=7
+2026-12-10T21:08:25.944-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.950-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.954-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.958-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.963-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.967-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.972-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.972-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: 7 llamadas 503 -> fallidas=7, almacenadas=7, peticiones=7
+2026-12-10T21:08:25.983-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.987-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.991-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.994-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:25.998-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:26.002-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:26.006-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:26.006-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: 7 llamadas 503 -> fallidas=7, almacenadas=7, peticiones=7
+2026-12-10T21:08:26.018-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.029-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:26.038-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:26.048-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.050-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.053-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.055-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.057-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.060-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.062-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.065-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.067-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:26.073-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:31.092-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: abierto 5000 ms hasta semiabierto (configurado 5000 ms)
+2026-12-10T21:08:31.168-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.173-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.177-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.182-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.187-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.191-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.195-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.199-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.203-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:31.208-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.249-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: abierto 10000 ms hasta semiabierto (configurado 10000 ms)
+2026-12-10T21:08:41.273-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.276-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.278-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.281-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.283-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.285-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.288-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.290-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.292-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:41.294-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.321-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: abierto 10000 ms hasta semiabierto (configurado 10000 ms)
+2026-12-10T21:08:51.347-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.367-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.379-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.382-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.386-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.389-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.392-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.395-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.398-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.401-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.404-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.408-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.410-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.410-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.411-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.411-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.411-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'validadorPrevision' is OPEN and does not permit further calls. La reserva continúa sin verificación previsional.
+2026-12-10T21:08:51.423-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.429-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.433-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.438-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.443-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.447-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.452-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.456-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.461-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.465-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.466-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'tarificacion' is OPEN and does not permit further calls
+2026-12-10T21:08:51.467-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'tarificacion' is OPEN and does not permit further calls
+2026-12-10T21:08:51.467-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'tarificacion' is OPEN and does not permit further calls
+2026-12-10T21:08:51.467-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'tarificacion' is OPEN and does not permit further calls
+2026-12-10T21:08:51.467-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'tarificacion' is OPEN and does not permit further calls
+2026-12-10T21:08:51.477-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.480-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.482-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.486-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.488-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.491-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.494-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.496-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.499-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.503-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:51.505-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'pacientes' is OPEN and does not permit further calls
+2026-12-10T21:08:51.505-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'pacientes' is OPEN and does not permit further calls
+2026-12-10T21:08:51.505-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'pacientes' is OPEN and does not permit further calls
+2026-12-10T21:08:51.506-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'pacientes' is OPEN and does not permit further calls
+2026-12-10T21:08:51.506-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: io.github.resilience4j.circuitbreaker.CallNotPermittedException: CircuitBreaker 'pacientes' is OPEN and does not permit further calls
+2026-12-10T21:08:55.434-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.RestClientException: Error while extracting response for type [cl.losandes.mediturno.reservas.infraestructura.clientes.Contratos$DetalleTarifa] and content type [application/octet-stream]
+2026-12-10T21:08:59.351-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:39047/api/pacientes/11.111.111-1": Read timed out
+2026-12-10T21:08:59.400-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.404-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.408-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.411-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.415-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.419-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.425-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.430-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.433-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.438-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.442-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.446-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.450-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.455-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.459-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.463-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.467-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.471-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.474-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.478-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpClientErrorException$NotFound: 404 Not Found: "{}"
+2026-12-10T21:08:59.535-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.539-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.543-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.546-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.550-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.553-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.557-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.560-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.564-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.564-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: 0 exitosas + 9 fallidas -> CLOSED (umbral 50 %)
+2026-12-10T21:08:59.573-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.577-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.580-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.584-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.587-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.590-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.593-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.596-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.600-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.604-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.604-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: 0 exitosas + 10 fallidas -> OPEN (umbral 50 %)
+2026-12-10T21:08:59.632-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.635-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.639-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.644-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.644-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: 6 exitosas + 4 fallidas -> CLOSED (umbral 50 %)
+2026-12-10T21:08:59.678-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.683-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.687-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.691-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.695-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.696-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: 5 exitosas + 5 fallidas -> OPEN (umbral 50 %)
+2026-12-10T21:08:59.748-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.751-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.755-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.760-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.765-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.769-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.773-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.777-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.781-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.781-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: 11 exitosas + 9 fallidas -> CLOSED (umbral 50 %)
+2026-12-10T21:08:59.828-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.832-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.836-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.841-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.844-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.848-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.852-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.856-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.859-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.863-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.863-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : tarificacion: 10 exitosas + 10 fallidas -> OPEN (umbral 50 %)
+2026-12-10T21:08:59.872-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.874-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.877-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.879-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.881-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.884-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.886-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.889-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.891-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.892-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: 0 exitosas + 9 fallidas -> CLOSED (umbral 50 %)
+2026-12-10T21:08:59.902-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.905-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.908-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.911-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.913-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.916-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.919-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.921-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.924-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.926-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.926-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: 0 exitosas + 10 fallidas -> OPEN (umbral 50 %)
+2026-12-10T21:08:59.946-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.949-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.951-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.953-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.953-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: 6 exitosas + 4 fallidas -> CLOSED (umbral 50 %)
+2026-12-10T21:08:59.971-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.973-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.975-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.977-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.980-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:08:59.980-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: 5 exitosas + 5 fallidas -> OPEN (umbral 50 %)
+2026-12-10T21:09:00.013-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.015-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.017-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.019-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.022-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.024-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.026-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.028-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.030-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.030-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: 11 exitosas + 9 fallidas -> CLOSED (umbral 50 %)
+2026-12-10T21:09:00.060-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.062-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.065-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.067-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.070-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.072-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.074-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.077-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.079-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.081-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}"
+2026-12-10T21:09:00.081-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : pacientes: 10 exitosas + 10 fallidas -> OPEN (umbral 50 %)
+2026-12-10T21:09:00.090-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.093-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.095-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.098-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.100-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.102-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.104-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.106-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.108-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.108-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 0 exitosas + 9 fallidas -> CLOSED (umbral 70 %)
+2026-12-10T21:09:00.116-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.118-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.120-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.122-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.125-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.127-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.129-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.131-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.134-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.136-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.137-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 0 exitosas + 10 fallidas -> OPEN (umbral 70 %)
+2026-12-10T21:09:00.157-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.159-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.161-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.163-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.165-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.166-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 5 exitosas + 5 fallidas -> CLOSED (umbral 70 %)
+2026-12-10T21:09:00.181-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.183-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.185-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.187-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.190-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.192-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.193-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 4 exitosas + 6 fallidas -> CLOSED (umbral 70 %)
+2026-12-10T21:09:00.207-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.209-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.211-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.213-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.215-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.217-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.219-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.219-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 3 exitosas + 7 fallidas -> OPEN (umbral 70 %)
+2026-12-10T21:09:00.241-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.244-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.246-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.249-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.250-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.252-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.255-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.257-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.259-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.262-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.265-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.268-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.270-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.270-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 7 exitosas + 13 fallidas -> CLOSED (umbral 70 %)
+2026-12-10T21:09:00.290-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.293-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.295-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.298-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.300-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.302-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.306-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.308-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.312-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.315-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.318-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.321-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.325-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.329-03:00  WARN 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.ValidadorPrevisionHttp       : Validador de Previsión no disponible para 11.111.111-1: org.springframework.web.client.HttpServerErrorException$ServiceUnavailable: 503 Service Unavailable: "{}". La reserva continúa sin verificación previsional.
+2026-12-10T21:09:00.329-03:00  INFO 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.ResilienciaClientesWireMockIT  : validadorPrevision: 6 exitosas + 14 fallidas -> OPEN (umbral 70 %)
+2026-12-10T21:09:00.359-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.clientes.TarificadorHttp       : ms-tarificacion no disponible al tarificar MEDICINA_GENERAL para 11.111.111-1: org.springframework.web.client.RestClientException: Error while extracting response for type [cl.losandes.mediturno.reservas.infraestructura.clientes.Contratos$DetalleTarifa] and content type [application/octet-stream]
+2026-12-10T21:09:00.378-03:00 ERROR 32223 --- [ms-reservas] [Pool-1-worker-1] c.l.m.r.i.c.RepositorioPacientesHttp     : ms-pacientes no disponible al consultar 11.111.111-1: org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:39047/api/pacientes/11.111.111-1": Connection reset
+[ERROR] Tests run: 44, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 38.62 s <<< FAILURE! -- in cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT
+[ERROR] cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnte503(Cliente)[1] -- Time elapsed: 0.011 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+[maxAttempts 3] 
+expected: 3
+ but was: 1
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnte503(ResilienciaClientesWireMockIT.java:429)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnte503(Cliente)[2] -- Time elapsed: 0.008 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+[maxAttempts 3] 
+expected: 3
+ but was: 1
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnte503(ResilienciaClientesWireMockIT.java:429)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnteErrorDeRed(Cliente)[1] -- Time elapsed: 0.025 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+[maxAttempts 3] 
+expected: 3
+ but was: 1
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnteErrorDeRed(ResilienciaClientesWireMockIT.java:444)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnteErrorDeRed(Cliente)[2] -- Time elapsed: 0.013 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+[maxAttempts 3] 
+expected: 3
+ but was: 2
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.integracion.ResilienciaClientesWireMockIT.reintentaAnteErrorDeRed(ResilienciaClientesWireMockIT.java:444)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ResilienciaClientesWireMockIT.reintentaAnte503:429 [maxAttempts 3] 
+expected: 3
+ but was: 1
+[ERROR]   ResilienciaClientesWireMockIT.reintentaAnte503:429 [maxAttempts 3] 
+expected: 3
+ but was: 1
+[ERROR]   ResilienciaClientesWireMockIT.reintentaAnteErrorDeRed:444 [maxAttempts 3] 
+expected: 3
+ but was: 1
+[ERROR]   ResilienciaClientesWireMockIT.reintentaAnteErrorDeRed:444 [maxAttempts 3] 
+expected: 3
+ but was: 2
+[INFO] 
+[ERROR] Tests run: 44, Failures: 4, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (reporte) @ ms-reservas ---
+[INFO] Loading execution data file /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/jacoco.exec
+[INFO] Analyzed bundle 'ms-reservas' with 67 classes
+[INFO] 
+[INFO] --- failsafe:3.2.5:verify (default) @ ms-reservas ---
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  43.836 s
+[INFO] Finished at: 2026-12-10T21:09:00-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-failsafe-plugin:3.2.5:verify (default) on project ms-reservas: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/cris/Workspace/26-2/PREG/PDS/pds-mediturno-release-2.1/ms-reservas/target/failsafe-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

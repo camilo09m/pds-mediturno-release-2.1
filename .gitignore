@@ -6,3 +6,7 @@ allure-results/
 *.iml
 Claude outputs/
 .jqwik-database
+corridas/
+corridas-e2/
+corridas-e2-post/
+corridas-e2-limpia/

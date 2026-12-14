@@ -1,0 +1,92 @@
+name: Contratos Pact
+
+# Contract testing entre ms-reservas (consumidor) y sus proveedores REST internos,
+# ms-tarificacion y ms-pacientes (E3-07 a E3-09).
+#
+#   1. consumidor: las pruebas de ms-reservas generan los pactos y los dejan como
+#      artefacto del pipeline.
+#   2. proveedores: cada proveedor se levanta y verifica los pactos recién generados,
+#      en su propio job. Un cambio incompatible en un proveedor deja este job en rojo
+#      antes de llegar al ambiente integrado.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contratos-pact-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+
+  consumidor:
+    name: Genera los pactos (ms-reservas)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: temurin
+          cache: maven
+
+      - name: Pruebas de contrato del consumidor
+        run: >
+          mvn -B -ntp -pl ms-reservas -am test
+          -Dtest='*PactTest'
+          -Dsurefire.failIfNoSpecifiedTests=false
+
+      - name: Publicar los pactos como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: pactos
+          path: contratos/pacts/*.json
+          if-no-files-found: error
+          retention-days: 14
+
+  proveedores:
+    name: Verifica los pactos (ms-tarificacion y ms-pacientes)
+    needs: consumidor
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: temurin
+          cache: maven
+
+      - name: Traer los pactos generados por el consumidor
+        uses: actions/download-artifact@v4
+        with:
+          name: pactos
+          path: contratos/pacts
+
+      - name: Verificación de los proveedores
+        run: >
+          mvn -B -ntp -pl ms-tarificacion,ms-pacientes -am verify
+          -Dit.test='*ProveedorPactIT'
+          -Dtest=NoExiste
+          -Dsurefire.failIfNoSpecifiedTests=false
+          -Dfailsafe.failIfNoSpecifiedTests=false
+
+      - name: Guardar los informes de verificación
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: informes-verificacion-pact
+          path: "**/target/failsafe-reports/**"
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,545 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< cl.losandes.mediturno:ms-reservas >------------------
+[INFO] Building ms-reservas 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (preparar-agente) @ ms-reservas ---
+[INFO] argLine set to -javaagent:/home/cadel/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ms-reservas ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ms-reservas ---
+[INFO] Copying 10 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ms-reservas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ms-reservas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Dec 03, 2026 2:44:51 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:51 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Dec 03, 2026 2:44:53 PM org.junit.platform.launcher.core.LauncherConfigurationParameters loadClasspathResource
+WARNING: Discovered 3 'junit-platform.properties' configuration files in the classpath; only the first will be used.
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Running cl.losandes.mediturno.reservas.api.EntradasMaliciosasApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.AnulacionEstadosApiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.XssNombrePacienteUiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.EntradasMalformadasApiTest
+[WARNING] Tests run: 4, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 0.318 s -- in cl.losandes.mediturno.reservas.ui.XssNombrePacienteUiTest
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.331 s -- in cl.losandes.mediturno.reservas.api.AnulacionEstadosApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.EscenariosPositivosApiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.TopeReservasActivasUiTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.008 s -- in cl.losandes.mediturno.reservas.ui.TopeReservasActivasUiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.ReservaDuplicadaUiTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.007 s -- in cl.losandes.mediturno.reservas.ui.ReservaDuplicadaUiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.NuevaReservaUiTest
+Playwright Host validation warning: 
+╔══════════════════════════════════════════════════════╗
+║ Host system is missing dependencies to run browsers. ║
+║ Missing libraries:                                   ║
+║     libicudata.so.66                                 ║
+║     libicui18n.so.66                                 ║
+║     libicuuc.so.66                                   ║
+║     libjpeg.so.8                                     ║
+║     libwebp.so.6                                     ║
+║     libpcre.so.3                                     ║
+║     libffi.so.7                                      ║
+║     libx264.so                                       ║
+╚══════════════════════════════════════════════════════╝
+    at validateDependenciesLinux (/tmp/playwright-java-17110738037833410538/package/lib/server/registry/dependencies.js:216:9)
+    at async Registry._validateHostRequirements (/tmp/playwright-java-17110738037833410538/package/lib/server/registry/index.js:626:43)
+    at async Registry._validateHostRequirementsForExecutableIfNeeded (/tmp/playwright-java-17110738037833410538/package/lib/server/registry/index.js:724:7)
+    at async Registry.validateHostRequirementsForExecutablesIfNeeded (/tmp/playwright-java-17110738037833410538/package/lib/server/registry/index.js:713:43)
+    at async t.<anonymous> (/tmp/playwright-java-17110738037833410538/package/lib/cli/program.js:119:7)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.676 s -- in cl.losandes.mediturno.reservas.api.EntradasMalformadasApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.InasistenciaApiTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.194 s -- in cl.losandes.mediturno.reservas.api.EntradasMaliciosasApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest
+[WARNING] Tests run: 3, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 6.878 s -- in cl.losandes.mediturno.reservas.ui.NuevaReservaUiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.MultaAnulacionUiTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.016 s -- in cl.losandes.mediturno.reservas.ui.MultaAnulacionUiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.ModificarHoraUiTest
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.008 s -- in cl.losandes.mediturno.reservas.ui.ModificarHoraUiTest
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.659 s -- in cl.losandes.mediturno.reservas.api.InasistenciaApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.ModificarHoraApiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.ListaDeEsperaUiTest
+[ERROR] Tests run: 5, Failures: 2, Errors: 0, Skipped: 1, Time elapsed: 0.989 s <<< FAILURE! -- in cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest
+[ERROR] cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest.cp27_anularPrimeraPromueveEnEspera -- Time elapsed: 0.506 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest.armarEscenario(ListaDeEsperaApiTest.java:30)
+	at cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest.cp27_anularPrimeraPromueveEnEspera(ListaDeEsperaApiTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest.cp26_crearEnBloqueOcupadoQuedaEnEspera -- Time elapsed: 0.457 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest.armarEscenario(ListaDeEsperaApiTest.java:30)
+	at cl.losandes.mediturno.reservas.api.ListaDeEsperaApiTest.cp26_crearEnBloqueOcupadoQuedaEnEspera(ListaDeEsperaApiTest.java:39)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[INFO] Running cl.losandes.mediturno.reservas.api.RelojSimuladoApiTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.174 s -- in cl.losandes.mediturno.reservas.api.RelojSimuladoApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.148 s -- in cl.losandes.mediturno.reservas.api.ModificarHoraApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.317 s -- in cl.losandes.mediturno.reservas.api.EscenariosPositivosApiTest
+[INFO] Running cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest
+[ERROR] Tests run: 10, Failures: 3, Errors: 0, Skipped: 2, Time elapsed: 1.404 s <<< FAILURE! -- in cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest
+[ERROR] cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.cp45_anular240MinutosMulta30 -- Time elapsed: 0.327 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 7500
+ but was: 6250
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.anularConAnticipacion(ValoresLimiteAnulacionApiTest.java:35)
+	at cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.cp45_anular240MinutosMulta30(ValoresLimiteAnulacionApiTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.cp46_anular239MinutosMulta30 -- Time elapsed: 0.299 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 7500
+ but was: 6250
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.anularConAnticipacion(ValoresLimiteAnulacionApiTest.java:35)
+	at cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.cp46_anular239MinutosMulta30(ValoresLimiteAnulacionApiTest.java:50)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.cp47_anular60MinutosMulta30 -- Time elapsed: 0.378 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 7500
+ but was: 6250
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.anularConAnticipacion(ValoresLimiteAnulacionApiTest.java:35)
+	at cl.losandes.mediturno.reservas.api.ValoresLimiteAnulacionApiTest.cp47_anular60MinutosMulta30(ValoresLimiteAnulacionApiTest.java:56)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[INFO] Running cl.losandes.mediturno.reservas.ui.BloqueoPorInasistenciasUiTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.006 s -- in cl.losandes.mediturno.reservas.ui.BloqueoPorInasistenciasUiTest
+[INFO] Running cl.losandes.mediturno.reservas.ui.CicloVidaReservaUiTest
+[ERROR] Tests run: 3, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 3.390 s <<< FAILURE! -- in cl.losandes.mediturno.reservas.ui.ListaDeEsperaUiTest
+[ERROR] cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp37_promoverYLuegoAnular -- Time elapsed: 0.380 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.crearEnEspera(SecuenciasCriticasApiTest.java:39)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.armarEscenario(SecuenciasCriticasApiTest.java:46)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp37_promoverYLuegoAnular(SecuenciasCriticasApiTest.java:155)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.ui.ListaDeEsperaUiTest.cp03_listaDeEsperaSePromueveAlAnularLaActiva -- Time elapsed: 3.383 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.ui.ListaDeEsperaUiTest.cp03_listaDeEsperaSePromueveAlAnularLaActiva(ListaDeEsperaUiTest.java:38)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] Tests run: 10, Failures: 6, Errors: 0, Skipped: 0, Time elapsed: 3.949 s <<< FAILURE! -- in cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest
+[ERROR] cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(Caso)[4] -- Time elapsed: 0.311 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEnEspera(TransicionesInvalidasApiTest.java:244)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEstado(TransicionesInvalidasApiTest.java:209)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.verificarRechazo(TransicionesInvalidasApiTest.java:151)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(TransicionesInvalidasApiTest.java:110)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.get(ForkJoinTask.java:991)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool.helpJoin(ForkJoinPool.java:2076)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:423)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp36_promoverYLuegoInasistencia -- Time elapsed: 0.386 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.crearEnEspera(SecuenciasCriticasApiTest.java:39)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.armarEscenario(SecuenciasCriticasApiTest.java:46)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp36_promoverYLuegoInasistencia(SecuenciasCriticasApiTest.java:138)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(Caso)[1] -- Time elapsed: 0.361 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEnEspera(TransicionesInvalidasApiTest.java:244)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEstado(TransicionesInvalidasApiTest.java:209)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.verificarRechazo(TransicionesInvalidasApiTest.java:151)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(TransicionesInvalidasApiTest.java:110)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.get(ForkJoinTask.java:991)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool.helpJoin(ForkJoinPool.java:2076)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:423)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp38_promoverYLuegoModificar -- Time elapsed: 0.365 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.crearEnEspera(SecuenciasCriticasApiTest.java:39)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.armarEscenario(SecuenciasCriticasApiTest.java:46)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp38_promoverYLuegoModificar(SecuenciasCriticasApiTest.java:172)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(Caso)[3] -- Time elapsed: 0.520 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEnEspera(TransicionesInvalidasApiTest.java:244)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEstado(TransicionesInvalidasApiTest.java:209)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.verificarRechazo(TransicionesInvalidasApiTest.java:151)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(TransicionesInvalidasApiTest.java:110)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.get(ForkJoinTask.java:991)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool.helpJoin(ForkJoinPool.java:2076)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:423)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp39_modificarConfirmadaYLuegoAnular -- Time elapsed: 0.597 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+[multa] 
+expected: 7500
+ but was: 6250
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.assertReserva(SecuenciasCriticasApiTest.java:105)
+	at cl.losandes.mediturno.reservas.api.SecuenciasCriticasApiTest.cp39_modificarConfirmadaYLuegoAnular(SecuenciasCriticasApiTest.java:202)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[ERROR] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 2.871 s <<< FAILURE! -- in cl.losandes.mediturno.reservas.ui.CicloVidaReservaUiTest
+[ERROR] cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(Caso)[2] -- Time elapsed: 0.404 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEnEspera(TransicionesInvalidasApiTest.java:244)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.prepararEstado(TransicionesInvalidasApiTest.java:209)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.verificarRechazo(TransicionesInvalidasApiTest.java:151)
+	at cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera(TransicionesInvalidasApiTest.java:110)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.qameta.allure.junit5.AllureJunit5.interceptTestTemplateMethod(AllureJunit5.java:59)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.tryRemoveAndExec(ForkJoinPool.java:1351)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:422)
+	at java.base/java.util.concurrent.ForkJoinTask.get(ForkJoinTask.java:991)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool.helpJoin(ForkJoinPool.java:2076)
+	at java.base/java.util.concurrent.ForkJoinTask.awaitDone(ForkJoinTask.java:423)
+	at java.base/java.util.concurrent.ForkJoinTask.join(ForkJoinTask.java:651)
+	at java.base/java.util.concurrent.RecursiveAction.exec(RecursiveAction.java:194)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.502 s -- in cl.losandes.mediturno.reservas.api.TransicionesInvalidasApiTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ListaDeEsperaApiTest.cp26_crearEnBloqueOcupadoQuedaEnEspera:39->armarEscenario:30 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   ListaDeEsperaApiTest.cp27_anularPrimeraPromueveEnEspera:52->armarEscenario:30 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   SecuenciasCriticasApiTest.cp36_promoverYLuegoInasistencia:138->armarEscenario:46->crearEnEspera:39 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   SecuenciasCriticasApiTest.cp37_promoverYLuegoAnular:155->armarEscenario:46->crearEnEspera:39 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   SecuenciasCriticasApiTest.cp38_promoverYLuegoModificar:172->armarEscenario:46->crearEnEspera:39 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   SecuenciasCriticasApiTest.cp39_modificarConfirmadaYLuegoAnular:202->assertReserva:105 [multa] 
+expected: 7500
+ but was: 6250
+[ERROR]   TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera:110->verificarRechazo:151->prepararEstado:209->prepararEnEspera:244 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera:110->verificarRechazo:151->prepararEstado:209->prepararEnEspera:244 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera:110->verificarRechazo:151->prepararEstado:209->prepararEnEspera:244 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   TransicionesInvalidasApiTest.cp30_eventosInvalidosDesdeEnEspera:110->verificarRechazo:151->prepararEstado:209->prepararEnEspera:244 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[ERROR]   ValoresLimiteAnulacionApiTest.cp45_anular240MinutosMulta30:44->anularConAnticipacion:35 
+expected: 7500
+ but was: 6250
+[ERROR]   ValoresLimiteAnulacionApiTest.cp46_anular239MinutosMulta30:50->anularConAnticipacion:35 
+expected: 7500
+ but was: 6250
+[ERROR]   ValoresLimiteAnulacionApiTest.cp47_anular60MinutosMulta30:56->anularConAnticipacion:35 
+expected: 7500
+ but was: 6250
+[ERROR]   ListaDeEsperaUiTest.cp03_listaDeEsperaSePromueveAlAnularLaActiva:38 
+expected: "EN_ESPERA"
+ but was: "BORRADOR"
+[INFO] 
+[ERROR] Tests run: 72, Failures: 14, Errors: 0, Skipped: 13
+[INFO] 
+[WARNING] Corrupted channel by directly writing to native stream in forked JVM 1. See FAQ web page and the dump file /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/surefire-reports/2026-12-03T14-44-50_309-jvmRun1.dumpstream
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  22.211 s
+[INFO] Finished at: 2026-12-03T14:45:09-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project ms-reservas: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/cadel/Escritorio/mediturno/entrega-3/ms-reservas/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
